@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a76e416ef498af042a5d4677fb8b206b, type: 3}
+  m_Name: ElfConfig
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.ElfConfig
+  _arrivalDuration: 1.2
+  _arrivalGap: 0.5
+  _walkSpeed: 3.5
+  _maxSpeed: 7
+  _climbSpeed: 5
+  _walkShare: 0.5
+  _standDistance: 0.45
+  _playerSpace: 1.8
+  _tries: 12
+  _strokePower: 2
+  _strokeSeconds: 0.16

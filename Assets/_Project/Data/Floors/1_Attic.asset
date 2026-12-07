@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccaf38bc54a305f44a537ce6c1d28d54, type: 3}
+  m_Name: 1_Attic
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.FloorConfig
+  _nameKey: floor.1.name
+  _pile: {fileID: 11400000, guid: 31ade452f13ffe8478ed09249c319b02, type: 2}
+  _toyValue: 1
+  _toughness: 1
+  _event: {fileID: 11400000, guid: e3c261de2a80ee349b1ccdbced12b2ca, type: 2}

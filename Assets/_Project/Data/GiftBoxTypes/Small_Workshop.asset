@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5834267df6875744ab5274b10ea7aefd, type: 3}
+  m_Name: Small_Workshop
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.GiftBoxType
+  _id: small
+  _weight: 70
+  _strokeCount: 6
+  _startsSnowstorm: 0
+  _blastCount: 0
+  _innerBoxes: 0
+  _innerScale: 0.78
+  _needsKey: 0
+  _hops: 0
+  _toys:
+  - Toy: {fileID: 11400000, guid: 27bef59d1feadb443ac9e722ed72cd74, type: 2}
+    Weight: 22
+  - Toy: {fileID: 11400000, guid: e2f774cb158ecb246b3ad524f66fc19f, type: 2}
+    Weight: 22
+  - Toy: {fileID: 11400000, guid: ea0986761d621ba408b75f8b369b64da, type: 2}
+    Weight: 20
+  - Toy: {fileID: 11400000, guid: 4282594bff2cda646b064be1574be12b, type: 2}
+    Weight: 14
+  - Toy: {fileID: 11400000, guid: 1fec1f05b6c42dc42a86a06fd7335375, type: 2}
+    Weight: 10
+  - Toy: {fileID: 11400000, guid: f41cc8027e9b7264fb80cfb123bff6cd, type: 2}
+    Weight: 8
+  - Toy: {fileID: 11400000, guid: 40e8ad05f7c707741a433f1a28c89191, type: 2}
+    Weight: 3.5
+  - Toy: {fileID: 11400000, guid: f2b12c40f809a934da3d4f7acd425964, type: 2}
+    Weight: 0.5
+  _prefab: {fileID: 5029907103953425587, guid: 30708a4f4bc966242b759a5bda74c924, type: 3}
+  _shapes:
+  - {fileID: 11400000, guid: d66363d06471de042bdc4aa77d98e947, type: 2}
+  - {fileID: 11400000, guid: d66363d06471de042bdc4aa77d98e947, type: 2}
+  - {fileID: 11400000, guid: f76cf75fdc8609640ac5c229cfc46835, type: 2}
+  - {fileID: 11400000, guid: b11df8d32122f8b46aad457a48301655, type: 2}
+  - {fileID: 11400000, guid: 77f7affc7bff0e54998b94a5214a9b7d, type: 2}
+  - {fileID: 11400000, guid: c54d49a8750b9b946b64b3be2bb0da83, type: 2}
+  - {fileID: 11400000, guid: 0d08a7d2c62c43a43b2ca722d8310a16, type: 2}
+  _looks:
+  - Wrap: {fileID: 2100000, guid: 09ade326b27cc1341b1159ec3aed1f4f, type: 2}
+    Ribbon: {fileID: 2100000, guid: b23ca07759c177448b520f86fd20d686, type: 2}
+  - Wrap: {fileID: 2100000, guid: 6e0b92fb3c0002147ab5d845799022ef, type: 2}
+    Ribbon: {fileID: 2100000, guid: 6afd122ab56a2ca4dbff96cd58e7187c, type: 2}
+  - Wrap: {fileID: 2100000, guid: 33dab03a3db3be7468f8cffec48a52f2, type: 2}
+    Ribbon: {fileID: 2100000, guid: 6afd122ab56a2ca4dbff96cd58e7187c, type: 2}
+  - Wrap: {fileID: 2100000, guid: 6d24e5a1bcf999544a1c4573a78f88f5, type: 2}
+    Ribbon: {fileID: 2100000, guid: b23ca07759c177448b520f86fd20d686, type: 2}
+  _size: 0.4
+  _heldScale: 1
+  _openJingle: {fileID: 0}

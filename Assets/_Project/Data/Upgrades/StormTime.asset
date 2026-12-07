@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fba3f426a33f654695a845459828744, type: 3}
+  m_Name: StormTime
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.UpgradeDefinition
+  _id: storm_time
+  _levels:
+  - Floor: 1
+    Cost: 830
+  - Floor: 1
+    Cost: 5500
+  - Floor: 1
+    Cost: 740000
+  _effect: {fileID: 11400000, guid: 7658fd00645517f44b14b819918cbe69, type: 2}
+  _requires: {fileID: 11400000, guid: 80cd0ad930cfae74e8df1423141a0d95, type: 2}
+  _requiredLevel: 1
+  _branch: 4
+  _treePosition: {x: 0, y: -2}

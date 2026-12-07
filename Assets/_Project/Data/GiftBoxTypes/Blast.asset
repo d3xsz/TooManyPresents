@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5834267df6875744ab5274b10ea7aefd, type: 3}
+  m_Name: Blast
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.GiftBoxType
+  _id: blast
+  _weight: 1
+  _strokeCount: 10
+  _startsSnowstorm: 0
+  _blastCount: 6
+  _innerBoxes: 0
+  _innerScale: 0.78
+  _needsKey: 0
+  _hops: 0
+  _toys:
+  - Toy: {fileID: 11400000, guid: 40e8ad05f7c707741a433f1a28c89191, type: 2}
+    Weight: 20
+  - Toy: {fileID: 11400000, guid: 24c84c05457184d44be84c3178517c99, type: 2}
+    Weight: 40
+  - Toy: {fileID: 11400000, guid: 566f2a94016c93840b57cdd933999dc5, type: 2}
+    Weight: 40
+  _prefab: {fileID: 5029907103953425587, guid: 30708a4f4bc966242b759a5bda74c924, type: 3}
+  _shapes:
+  - {fileID: 11400000, guid: ca2dd5e1d1395ce4bade2a7e0682be94, type: 2}
+  _looks:
+  - Wrap: {fileID: 2100000, guid: 41ffeb08c4433fd4cb95d22db7a11731, type: 2}
+    Ribbon: {fileID: 2100000, guid: c34ae2c50e9ad8b4fa57a0d5c22b4a93, type: 2}
+  _size: 0.41
+  _heldScale: 1.2
+  _openJingle: {fileID: 0}

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5834267df6875744ab5274b10ea7aefd, type: 3}
+  m_Name: Runner
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.GiftBoxType
+  _id: runner
+  _weight: 1
+  _strokeCount: 4
+  _startsSnowstorm: 0
+  _blastCount: 0
+  _innerBoxes: 0
+  _innerScale: 0.78
+  _needsKey: 0
+  _hops: 3
+  _toys:
+  - Toy: {fileID: 11400000, guid: d7a9cd397d2eece40872cd0150cd2c5c, type: 2}
+    Weight: 40
+  - Toy: {fileID: 11400000, guid: 25878ab5b9e2f4d418878162e72788e8, type: 2}
+    Weight: 40
+  - Toy: {fileID: 11400000, guid: fa63df8b8d936e346be4f19ff6d6705e, type: 2}
+    Weight: 20
+  _prefab: {fileID: 5029907103953425587, guid: 30708a4f4bc966242b759a5bda74c924, type: 3}
+  _shapes:
+  - {fileID: 11400000, guid: e255e5fd098ce59469e25c1d8d822081, type: 2}
+  _looks:
+  - Wrap: {fileID: 2100000, guid: f625ef4c3e358ac41a77b6e9281553b2, type: 2}
+    Ribbon: {fileID: 2100000, guid: b23ca07759c177448b520f86fd20d686, type: 2}
+  _size: 0.4
+  _heldScale: 1.1
+  _openJingle: {fileID: 0}

@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48cc320f46d8d5348b39c3978a79554e, type: 3}
+  m_Name: TrashConfig
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.TrashConfig
+  _paperPerGift: 1
+  _heapSize: 3
+  _scatter: 0.45
+  _collectSeconds: 0.07
+  _maxHeaps: 120
+  _messStart: 40
+  _messFull: 160
+  _slowestWalk: 0.75
+  _heat: {fileID: 11400000, guid: 20ffc449b101a5b4fabec3c86158cd3c, type: 2}
+  _secondsPerPaper: 2

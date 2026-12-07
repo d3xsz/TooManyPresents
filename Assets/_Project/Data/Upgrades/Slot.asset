@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fba3f426a33f654695a845459828744, type: 3}
+  m_Name: Slot
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.UpgradeDefinition
+  _id: slot
+  _levels:
+  - Floor: 1
+    Cost: 1700
+  - Floor: 1
+    Cost: 140000
+  - Floor: 2
+    Cost: 7400000
+  - Floor: 3
+    Cost: 1200000000
+  _effect: {fileID: 11400000, guid: 65f3c9dd0ec46c745a548b7e2f7d063e, type: 2}
+  _requires: {fileID: 11400000, guid: 24be3f32ea905a149a9211863e9e99da, type: 2}
+  _requiredLevel: 1
+  _branch: 2
+  _treePosition: {x: 3, y: -1}

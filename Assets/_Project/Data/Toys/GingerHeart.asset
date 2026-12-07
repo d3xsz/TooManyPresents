@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 991a4ea08862caf4f9908b0eca5e5bac, type: 3}
+  m_Name: GingerHeart
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.ToyType
+  _id: ginger_heart
+  _value: 3
+  _mesh: {fileID: 4300000, guid: 7c3e893ef92295846bf5d7584608331c, type: 2}
+  _materials:
+  - {fileID: 2100000, guid: 011556fc14ae0b54d927a83222954ead, type: 2}
+  _icon: {fileID: 304944038812271230, guid: 66ea73b130ad06141956db5f8e183a0a, type: 3}

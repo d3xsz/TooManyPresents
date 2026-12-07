@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bec43d98e5bee3247ad035a77061dc22, type: 3}
+  m_Name: 3_IceCellar_Pile
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.PileConfig
+  _totalGifts: 6000
+  _types:
+  - {fileID: 11400000, guid: 8cba09bc8c110c74ea0c0079f0bf69e9, type: 2}
+  - {fileID: 11400000, guid: b319904fe21799c4291dfbf771404ec3, type: 2}
+  - {fileID: 11400000, guid: 8ff293f675e188042a958be57c293b92, type: 2}
+  - {fileID: 11400000, guid: 041b44a4c08e5cf4ab7f242ab1f41d37, type: 2}
+  - {fileID: 11400000, guid: 9bcb3207b0f764446a32816421458735, type: 2}
+  - {fileID: 11400000, guid: f7f55d4bc6ad16648a5a0afc91409142, type: 2}
+  - {fileID: 11400000, guid: 355ec13fa5fe96946b97260bd41ec1be, type: 2}
+  _cellSize: 0.42
+  _radius: {x: 5.7, y: 6.1}
+  _profile: 0.75
+  _twist: 5
+  _shift: 0.012
+  _maxStep: 3
+  _rollsPerSecond: 30
+  _playerSpace: 0.9
+  _boxPool: 48
+  _lingerSeconds: 0.6

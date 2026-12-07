@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fba3f426a33f654695a845459828744, type: 3}
+  m_Name: AutoFeed
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.UpgradeDefinition
+  _id: auto_feed
+  _levels:
+  - Floor: 1
+    Cost: 5200
+  _effect: {fileID: 11400000, guid: c13ecc3c61d440f4d88f7b65ee57faa9, type: 2}
+  _requires: {fileID: 11400000, guid: 12343e6d270f91c48b9b682cc72cd5fb, type: 2}
+  _requiredLevel: 1
+  _branch: 2
+  _treePosition: {x: 4, y: 0}

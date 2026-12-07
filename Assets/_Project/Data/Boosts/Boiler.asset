@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7a712d61265edd4ea259ef464047e2b, type: 3}
+  m_Name: Boiler
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.BoostDefinition
+  _id: boiler
+  _seconds: 40
+  _gifts: 0
+  _changes:
+  - Stat: 7
+    Change: 2
+    Value: 0.5
+  - Stat: 6
+    Change: 2
+    Value: 2
+  _startsSnowstorm: 0
+  _toysWorth: 0
+  _hasNeed: 0
+  _need: 0
+  _picture: {fileID: 11400000, guid: 0e3afdd872eab5043a14e5754dd0b0fe, type: 2}
+  _color: {r: 0.6039216, g: 0.1254902, b: 0.14117648, a: 1}

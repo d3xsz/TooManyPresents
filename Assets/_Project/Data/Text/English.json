@@ -1,0 +1,1460 @@
+{
+ "Entries": [
+  {
+   "Key": "hud.joy",
+   "Text": "Joy"
+  },
+  {
+   "Key": "hud.gifts_left",
+   "Text": "Gifts Left"
+  },
+  {
+   "Key": "hud.combo",
+   "Text": "Combo {0}"
+  },
+  {
+   "Key": "hud.snowstorm",
+   "Text": "Snowstorm!"
+  },
+  {
+   "Key": "shop.title",
+   "Text": "Upgrade Tree"
+  },
+  {
+   "Key": "shop.open_hint",
+   "Text": "Upgrades"
+  },
+  {
+   "Key": "shop.level",
+   "Text": "Level {0} / {1}"
+  },
+  {
+   "Key": "shop.cost",
+   "Text": "{0} Joy"
+  },
+  {
+   "Key": "shop.maxed",
+   "Text": "Done"
+  },
+  {
+   "Key": "golden.ribbons",
+   "Text": "Golden Ribbon  {0} / {1}"
+  },
+  {
+   "Key": "golden.ribbon_found",
+   "Text": "A piece of golden ribbon! The glow inside the pile grows stronger."
+  },
+  {
+   "Key": "golden.appeared",
+   "Text": "Something golden sits on top of the pile!"
+  },
+  {
+   "Key": "ending.title",
+   "Text": "Merry Christmas, Santa!"
+  },
+  {
+   "Key": "ending.thanks",
+   "Text": "Every gift here was a thank-you.\nThis one is for you: thanks for playing!"
+  },
+  {
+   "Key": "ending.gifts",
+   "Text": "Gifts opened: {0}"
+  },
+  {
+   "Key": "ending.time",
+   "Text": "Time: {0}"
+  },
+  {
+   "Key": "ending.continue",
+   "Text": "Keep opening gifts"
+  },
+  {
+   "Key": "toy.candy_cane",
+   "Text": "Candy cane"
+  },
+  {
+   "Key": "toy.cookie",
+   "Text": "Cookie"
+  },
+  {
+   "Key": "toy.ball",
+   "Text": "Glass bauble"
+  },
+  {
+   "Key": "toy.bell",
+   "Text": "Jingle bell"
+  },
+  {
+   "Key": "toy.mug",
+   "Text": "Cocoa mug"
+  },
+  {
+   "Key": "toy.gingerbread",
+   "Text": "Gingerbread man"
+  },
+  {
+   "Key": "toy.hat",
+   "Text": "Santa hat"
+  },
+  {
+   "Key": "toy.teddy",
+   "Text": "Teddy bear"
+  },
+  {
+   "Key": "toy.nutcracker",
+   "Text": "Nutcracker"
+  },
+  {
+   "Key": "toy.train",
+   "Text": "Toy train"
+  },
+  {
+   "Key": "toy.snow_globe",
+   "Text": "Snow globe"
+  },
+  {
+   "Key": "toy.ginger_house",
+   "Text": "Gingerbread house"
+  },
+  {
+   "Key": "toy.sleigh",
+   "Text": "Golden sleigh"
+  },
+  {
+   "Key": "hud.bag",
+   "Text": "Bag"
+  },
+  {
+   "Key": "hint.take",
+   "Text": "Click a gift to take it"
+  },
+  {
+   "Key": "hint.tear",
+   "Text": "Click, click, click: tear the paper!"
+  },
+  {
+   "Key": "hint.hold",
+   "Text": "Hold to keep opening"
+  },
+  {
+   "Key": "hint.collect",
+   "Text": "Click to put the toy in your bag"
+  },
+  {
+   "Key": "hint.bag_full",
+   "Text": "Your bag is full! Take the toys to the Joy Grinder"
+  },
+  {
+   "Key": "hint.grinder",
+   "Text": "Click to throw the toys into the machine"
+  },
+  {
+   "Key": "shop.locked",
+   "Text": "First {0}, level {1}"
+  },
+  {
+   "Key": "shop.locked_cost",
+   "Text": "Locked"
+  },
+  {
+   "Key": "shop.change",
+   "Text": "Now: {0}\nNext level: {1}"
+  },
+  {
+   "Key": "upgrade.tool.name",
+   "Text": "Better Tool"
+  },
+  {
+   "Key": "upgrade.tool.description",
+   "Text": "You get a new tool. A stronger tool opens a gift in fewer strokes. Boxes on the lower floors are tougher; you'll need a good tool there."
+  },
+  {
+   "Key": "upgrade.tool.value",
+   "Text": "{0:0.##}"
+  },
+  {
+   "Key": "upgrade.tool.level.0",
+   "Text": "Bare hands"
+  },
+  {
+   "Key": "upgrade.tool.level.1",
+   "Text": "Warm gloves"
+  },
+  {
+   "Key": "upgrade.tool.level.2",
+   "Text": "Letter opener"
+  },
+  {
+   "Key": "upgrade.tool.level.3",
+   "Text": "Scissors"
+  },
+  {
+   "Key": "upgrade.tool.level.4",
+   "Text": "Golden scissors"
+  },
+  {
+   "Key": "upgrade.tool.level.5",
+   "Text": "Magic wand"
+  },
+  {
+   "Key": "upgrade.hold.name",
+   "Text": "Firm Grip"
+  },
+  {
+   "Key": "upgrade.hold.description",
+   "Text": "Hold the left mouse button instead of clicking each time: the strokes come on their own. Every level adds more strokes per second."
+  },
+  {
+   "Key": "upgrade.hold.value",
+   "Text": "{0:0.#} strokes per second"
+  },
+  {
+   "Key": "upgrade.hold.level.0",
+   "Text": "Clicking only"
+  },
+  {
+   "Key": "upgrade.quick_hands.name",
+   "Text": "Quick Hands"
+  },
+  {
+   "Key": "upgrade.quick_hands.description",
+   "Text": "The gift you click comes from the pile to your hands faster. Less waiting when you open gifts one after another."
+  },
+  {
+   "Key": "upgrade.quick_hands.value",
+   "Text": "{0:0.##} seconds"
+  },
+  {
+   "Key": "upgrade.bag.name",
+   "Text": "Big Bag"
+  },
+  {
+   "Key": "upgrade.bag.description",
+   "Text": "More toys fit in your bag. You open more gifts before it fills and walk to the machine less often."
+  },
+  {
+   "Key": "upgrade.bag.value",
+   "Text": "{0:0} toys"
+  },
+  {
+   "Key": "upgrade.auto_collect.name",
+   "Text": "Magnetic Bag"
+  },
+  {
+   "Key": "upgrade.auto_collect.description",
+   "Text": "The toy from a gift jumps into your bag without a click. You go straight on to the next gift."
+  },
+  {
+   "Key": "upgrade.auto_collect.value",
+   "Text": "{0:0.##}"
+  },
+  {
+   "Key": "upgrade.auto_collect.level.0",
+   "Text": "By hand"
+  },
+  {
+   "Key": "upgrade.auto_collect.level.1",
+   "Text": "Automatic"
+  },
+  {
+   "Key": "upgrade.grinder_power.name",
+   "Text": "Sharp Teeth"
+  },
+  {
+   "Key": "upgrade.grinder_power.description",
+   "Text": "The Joy Grinder gets more Joy out of every toy. It works on every toy that goes in; the safest gain there is."
+  },
+  {
+   "Key": "upgrade.grinder_power.value",
+   "Text": "x{0:0.##} Joy"
+  },
+  {
+   "Key": "upgrade.grinder_size.name",
+   "Text": "Wide Hopper"
+  },
+  {
+   "Key": "upgrade.grinder_size.description",
+   "Text": "The machine grinds more toys in one go. Big loads pay better: every toy above 20 adds extra Joy to the whole load."
+  },
+  {
+   "Key": "upgrade.grinder_size.value",
+   "Text": "{0:0} toys"
+  },
+  {
+   "Key": "upgrade.grinder_speed.name",
+   "Text": "Hot Motor"
+  },
+  {
+   "Key": "upgrade.grinder_speed.description",
+   "Text": "The machine grinds a load in less time. Your Joy arrives sooner and the next load waits less."
+  },
+  {
+   "Key": "upgrade.grinder_speed.value",
+   "Text": "{0:0.#} seconds"
+  },
+  {
+   "Key": "upgrade.first_elf.name",
+   "Text": "First Elf"
+  },
+  {
+   "Key": "upgrade.first_elf.description",
+   "Text": "An elf comes to help. It opens gifts by itself and throws the toys straight into the machine. It leaves the starred gifts to you. Every level makes it open gifts more often."
+  },
+  {
+   "Key": "upgrade.first_elf.value",
+   "Text": "a gift every {0:0} seconds"
+  },
+  {
+   "Key": "upgrade.first_elf.level.0",
+   "Text": "No elf"
+  },
+  {
+   "Key": "upgrade.elf_team.name",
+   "Text": "Elf Team"
+  },
+  {
+   "Key": "upgrade.elf_team.description",
+   "Text": "One more elf joins the team. Every elf works on its own: two elves means twice the gifts."
+  },
+  {
+   "Key": "upgrade.elf_team.value",
+   "Text": "{0:0} elves"
+  },
+  {
+   "Key": "upgrade.elf_team.level.0",
+   "Text": "1 elf"
+  },
+  {
+   "Key": "toy.chocolate_cookie",
+   "Text": "Chocolate chip cookie"
+  },
+  {
+   "Key": "toy.pinecone",
+   "Text": "Pinecone"
+  },
+  {
+   "Key": "toy.hand_bell",
+   "Text": "Hand bell"
+  },
+  {
+   "Key": "toy.ginger_heart",
+   "Text": "Gingerbread heart"
+  },
+  {
+   "Key": "toy.red_teddy",
+   "Text": "Chubby bear"
+  },
+  {
+   "Key": "toy.firecracker",
+   "Text": "Christmas cracker"
+  },
+  {
+   "Key": "toy.snowflake_cookie",
+   "Text": "Snowflake cookie"
+  },
+  {
+   "Key": "toy.jam_cookie",
+   "Text": "Jam cookie"
+  },
+  {
+   "Key": "toy.snowman",
+   "Text": "Snowman"
+  },
+  {
+   "Key": "toy.tall_snowman",
+   "Text": "Snowman with a hat"
+  },
+  {
+   "Key": "toy.wooden_sleigh",
+   "Text": "Wooden sleigh"
+  },
+  {
+   "Key": "toy.candle",
+   "Text": "Fancy candle"
+  },
+  {
+   "Key": "toy.pie",
+   "Text": "Little pie"
+  },
+  {
+   "Key": "toy.hot_chocolate",
+   "Text": "Hot chocolate"
+  },
+  {
+   "Key": "toy.pudding",
+   "Text": "Christmas pudding"
+  },
+  {
+   "Key": "toy.candle_arch",
+   "Text": "Candle arch"
+  },
+  {
+   "Key": "toy.fireplace",
+   "Text": "Tiny fireplace"
+  },
+  {
+   "Key": "toy.star_cookie",
+   "Text": "Star cookie"
+  },
+  {
+   "Key": "toy.silver_bell",
+   "Text": "Silver bell"
+  },
+  {
+   "Key": "toy.wreath",
+   "Text": "Christmas wreath"
+  },
+  {
+   "Key": "toy.little_tree",
+   "Text": "Little tree"
+  },
+  {
+   "Key": "toy.cake_tower",
+   "Text": "Cake tower"
+  },
+  {
+   "Key": "floor.1.name",
+   "Text": "Attic"
+  },
+  {
+   "Key": "floor.2.name",
+   "Text": "Toy Workshop"
+  },
+  {
+   "Key": "floor.3.name",
+   "Text": "Ice Cellar"
+  },
+  {
+   "Key": "floor.4.name",
+   "Text": "Boiler Room"
+  },
+  {
+   "Key": "floor.5.name",
+   "Text": "Ground Floor"
+  },
+  {
+   "Key": "floor.number",
+   "Text": "Floor {0} / {1}"
+  },
+  {
+   "Key": "floor.label",
+   "Text": "Floor {0}/{1}: {2}"
+  },
+  {
+   "Key": "hatch.unlocked",
+   "Text": "Every gift is open! Stand back, the Giant Gift is coming"
+  },
+  {
+   "Key": "hatch.locked",
+   "Text": "The chimney hatch is locked: open {0} more gifts"
+  },
+  {
+   "Key": "hatch.covered",
+   "Text": "Stand back: the Giant Gift will land here"
+  },
+  {
+   "Key": "hint.hatch",
+   "Text": "Click to jump down the chimney!"
+  },
+  {
+   "Key": "toy.golden",
+   "Text": "Golden {0}!"
+  },
+  {
+   "Key": "blast.popup",
+   "Text": "BOOM! +{0} gifts"
+  },
+  {
+   "Key": "tree.help",
+   "Text": "Move: drag   Zoom: mouse wheel   Buy: click   Close: Esc"
+  },
+  {
+   "Key": "tree.level",
+   "Text": "{0}/{1}"
+  },
+  {
+   "Key": "tree.floor",
+   "Text": "Floor {0}"
+  },
+  {
+   "Key": "tree.floor_long",
+   "Text": "Opens on floor {0}"
+  },
+  {
+   "Key": "upgrade.strength.name",
+   "Text": "Strong Wrists"
+  },
+  {
+   "Key": "upgrade.strength.description",
+   "Text": "Whatever tool you hold, every stroke hits harder. Tough boxes open in fewer strokes."
+  },
+  {
+   "Key": "upgrade.strength.value",
+   "Text": "x{0:0.##} stroke power"
+  },
+  {
+   "Key": "upgrade.reach.name",
+   "Text": "Long Arms"
+  },
+  {
+   "Key": "upgrade.reach.description",
+   "Text": "You can take gifts from farther away. Reach the top and the middle of the pile without walking up to it."
+  },
+  {
+   "Key": "upgrade.reach.value",
+   "Text": "x{0:0.##} reach"
+  },
+  {
+   "Key": "upgrade.walk.name",
+   "Text": "Nimble Boots"
+  },
+  {
+   "Key": "upgrade.walk.description",
+   "Text": "You walk faster. The way between the pile and the Joy Grinder gets shorter, leaving more time for gifts."
+  },
+  {
+   "Key": "upgrade.walk.value",
+   "Text": "x{0:0.##} speed"
+  },
+  {
+   "Key": "upgrade.combo_time.name",
+   "Text": "Warm Rhythm"
+  },
+  {
+   "Key": "upgrade.combo_time.description",
+   "Text": "Your combo grows while you open gifts by hand without a break, and fades when you stop. This upgrade slows the fade: you can keep your combo through a trip to the machine."
+  },
+  {
+   "Key": "upgrade.combo_time.value",
+   "Text": "+{0:0.#} seconds"
+  },
+  {
+   "Key": "upgrade.combo_power.name",
+   "Text": "Combo Master"
+  },
+  {
+   "Key": "upgrade.combo_power.description",
+   "Text": "The bigger your combo, the more the gifts you open by hand are worth. This upgrade multiplies the combo's extra value; long combos pay off big."
+  },
+  {
+   "Key": "upgrade.combo_power.value",
+   "Text": "x{0:0.##} combo reward"
+  },
+  {
+   "Key": "upgrade.toy_value.name",
+   "Text": "Shiny Toys"
+  },
+  {
+   "Key": "upgrade.toy_value.description",
+   "Text": "Every toy from every gift is worth more. This includes the ones the elves and the blasts open."
+  },
+  {
+   "Key": "upgrade.toy_value.value",
+   "Text": "x{0:0.##} value"
+  },
+  {
+   "Key": "upgrade.gold_chance.name",
+   "Text": "Golden Touch"
+  },
+  {
+   "Key": "upgrade.gold_chance.description",
+   "Text": "Every gift you open by hand has a chance to hold a golden toy. A golden toy is worth 10 times the normal one."
+  },
+  {
+   "Key": "upgrade.gold_chance.value",
+   "Text": "{0:0.#}% chance"
+  },
+  {
+   "Key": "upgrade.gold_power.name",
+   "Text": "Pure Gold"
+  },
+  {
+   "Key": "upgrade.gold_power.description",
+   "Text": "Golden toys are multiplied once more. The higher your Golden Touch, the more this pays."
+  },
+  {
+   "Key": "upgrade.gold_power.value",
+   "Text": "x{0:0.##} golden value"
+  },
+  {
+   "Key": "upgrade.load_bonus.name",
+   "Text": "Tight Press"
+  },
+  {
+   "Key": "upgrade.load_bonus.description",
+   "Text": "The extra Joy you get for putting more than 20 toys into the machine is multiplied. Grows with Wide Hopper and Big Bag."
+  },
+  {
+   "Key": "upgrade.load_bonus.value",
+   "Text": "x{0:0.##} extra Joy"
+  },
+  {
+   "Key": "upgrade.elf_value.name",
+   "Text": "Master Elves"
+  },
+  {
+   "Key": "upgrade.elf_value.description",
+   "Text": "Toys from the gifts the elves open are worth more. Yours stay the same."
+  },
+  {
+   "Key": "upgrade.elf_value.value",
+   "Text": "x{0:0.##} elf value"
+  },
+  {
+   "Key": "upgrade.elf_speed.name",
+   "Text": "Hot Cocoa"
+  },
+  {
+   "Key": "upgrade.elf_speed.description",
+   "Text": "Elves wait less between two gifts. x0.5 means half the wait: the elves work twice as fast."
+  },
+  {
+   "Key": "upgrade.elf_speed.value",
+   "Text": "x{0:0.##} wait"
+  },
+  {
+   "Key": "upgrade.blast_chance.name",
+   "Text": "Gift Blast"
+  },
+  {
+   "Key": "upgrade.blast_chance.description",
+   "Text": "A gift you open by hand sometimes bursts and opens its neighbours in the pile too. Their toys fly straight to the machine and take no room in your bag."
+  },
+  {
+   "Key": "upgrade.blast_chance.value",
+   "Text": "{0:0.#}% chance"
+  },
+  {
+   "Key": "upgrade.blast_size.name",
+   "Text": "Big Blast"
+  },
+  {
+   "Key": "upgrade.blast_size.description",
+   "Text": "Every blast opens more gifts from the pile. The higher your Gift Blast chance, the more it pays."
+  },
+  {
+   "Key": "upgrade.blast_size.value",
+   "Text": "+{0:0} gifts"
+  },
+  {
+   "Key": "upgrade.storm_time.name",
+   "Text": "Long Storm"
+  },
+  {
+   "Key": "upgrade.storm_time.description",
+   "Text": "Opening a starred gift starts a snowstorm and every toy is worth more. This upgrade makes the storm last longer."
+  },
+  {
+   "Key": "upgrade.storm_time.value",
+   "Text": "+{0:0} seconds"
+  },
+  {
+   "Key": "upgrade.storm_power.name",
+   "Text": "Fierce Storm"
+  },
+  {
+   "Key": "upgrade.storm_power.description",
+   "Text": "Every toy opened during a snowstorm is worth even more. When the storm starts, open gifts fast."
+  },
+  {
+   "Key": "upgrade.storm_power.value",
+   "Text": "x{0:0.##} storm value"
+  },
+  {
+   "Key": "upgrade.storm_chance.name",
+   "Text": "Snow Caller"
+  },
+  {
+   "Key": "upgrade.storm_chance.description",
+   "Text": "No need to wait for a starred gift: every gift you open by hand has a small chance to start a snowstorm."
+  },
+  {
+   "Key": "upgrade.storm_chance.value",
+   "Text": "{0:0.#}% chance"
+  },
+  {
+   "Key": "hud.keys",
+   "Text": "Keys"
+  },
+  {
+   "Key": "hint.locked",
+   "Text": "Locked! Its key will come out of another gift"
+  },
+  {
+   "Key": "hint.unlock",
+   "Text": "Click to unlock it with a key"
+  },
+  {
+   "Key": "hint.runner",
+   "Text": "This gift runs away! Keep after it; you'll catch it when it gets tired"
+  },
+  {
+   "Key": "slot.title",
+   "Text": "Christmas\nLuck"
+  },
+  {
+   "Key": "slot.bet",
+   "Text": "BET"
+  },
+  {
+   "Key": "slot.times",
+   "Text": "x{0:0.#}"
+  },
+  {
+   "Key": "slot.storm",
+   "Text": "SNOW"
+  },
+  {
+   "Key": "slot.jackpot",
+   "Text": "JACKPOT!"
+  },
+  {
+   "Key": "slot.poor",
+   "Text": "NOT ENOUGH JOY"
+  },
+  {
+   "Key": "hint.slot",
+   "Text": "Click to pull the lever"
+  },
+  {
+   "Key": "upgrade.slot.name",
+   "Text": "Christmas Luck"
+  },
+  {
+   "Key": "upgrade.slot.description",
+   "Text": "A lucky machine arrives in the hall. Bet your Joy and pull the lever: three of the same toy multiply your bet, otherwise you lose it. Later levels raise the prizes."
+  },
+  {
+   "Key": "upgrade.slot.value",
+   "Text": "prizes x{0:0.##}"
+  },
+  {
+   "Key": "upgrade.slot.level.0",
+   "Text": "No machine"
+  },
+  {
+   "Key": "slot.share",
+   "Text": "{0:0.#}%"
+  },
+  {
+   "Key": "slot.all",
+   "Text": "ALL"
+  },
+  {
+   "Key": "hint.slot_bet",
+   "Text": "Click to choose your bet"
+  },
+  {
+   "Key": "grinder.sign",
+   "Text": "Joy\nGrinder"
+  },
+  {
+   "Key": "chest.title",
+   "Text": "Key Chest"
+  },
+  {
+   "Key": "chest.price",
+   "Text": "{0} / {1} keys"
+  },
+  {
+   "Key": "chest.refused",
+   "Text": "The chest wants {0} keys. Keys come from gifts and elf requests"
+  },
+  {
+   "Key": "hint.chest",
+   "Text": "Click to open the chest with your keys"
+  },
+  {
+   "Key": "hint.chest_poor",
+   "Text": "Not enough keys: they come from gifts and elf requests"
+  },
+  {
+   "Key": "hint.chest_card",
+   "Text": "Click to pick this card"
+  },
+  {
+   "Key": "boost.golden.name",
+   "Text": "Golden Hands"
+  },
+  {
+   "Key": "boost.golden.text",
+   "Text": "For 30 seconds every gift you open holds a golden toy"
+  },
+  {
+   "Key": "boost.frenzy.name",
+   "Text": "Crazy Elves"
+  },
+  {
+   "Key": "boost.frenzy.text",
+   "Text": "For 90 seconds the elves work three times as fast and their finds are worth three times as much"
+  },
+  {
+   "Key": "boost.blast.name",
+   "Text": "Blast"
+  },
+  {
+   "Key": "boost.blast.text",
+   "Text": "Your next 10 gifts burst and open the ones around them"
+  },
+  {
+   "Key": "boost.storm.name",
+   "Text": "Great Storm"
+  },
+  {
+   "Key": "boost.storm.text",
+   "Text": "A snowstorm longer and stronger than usual starts right away"
+  },
+  {
+   "Key": "boost.grinder.name",
+   "Text": "Turbo Grinder"
+  },
+  {
+   "Key": "boost.grinder.text",
+   "Text": "For 90 seconds the grinder gives double Joy"
+  },
+  {
+   "Key": "boost.strength.name",
+   "Text": "Giant Strength"
+  },
+  {
+   "Key": "boost.strength.text",
+   "Text": "For 60 seconds your hands are ten times stronger"
+  },
+  {
+   "Key": "boost.combo.name",
+   "Text": "Combo Fever"
+  },
+  {
+   "Key": "boost.combo.text",
+   "Text": "For 90 seconds your combo fades slowly and pays double"
+  },
+  {
+   "Key": "boost.dust.name",
+   "Text": "Magic Dust"
+  },
+  {
+   "Key": "boost.dust.text",
+   "Text": "For 2 minutes every toy is worth double"
+  },
+  {
+   "Key": "boost.purse.name",
+   "Text": "Joy Purse"
+  },
+  {
+   "Key": "boost.purse.text",
+   "Text": "You get as much Joy as grinding 400 toys, right now"
+  },
+  {
+   "Key": "boost.boiler.name",
+   "Text": "Boiling Boiler"
+  },
+  {
+   "Key": "giant.fell",
+   "Text": "The Giant Gift is coming!"
+  },
+  {
+   "Key": "giant.opened",
+   "Text": "The Giant Gift is open! The chimney is clear"
+  },
+  {
+   "Key": "hint.giant",
+   "Text": "Click to tear the Giant Gift's paper"
+  },
+  {
+   "Key": "hint.giant_hold",
+   "Text": "Hold to tear the Giant Gift's paper"
+  },
+  {
+   "Key": "request.title",
+   "Text": "Elf Requests"
+  },
+  {
+   "Key": "request.progress",
+   "Text": "{0} / {1}"
+  },
+  {
+   "Key": "request.keys",
+   "Text": "{0} keys"
+  },
+  {
+   "Key": "request.joy",
+   "Text": "{0} Joy"
+  },
+  {
+   "Key": "request.take",
+   "Text": "Done! Take your reward"
+  },
+  {
+   "Key": "request.ready",
+   "Text": "Your reward is on the board"
+  },
+  {
+   "Key": "request.done",
+   "Text": "Elf request done! Reward on the board"
+  },
+  {
+   "Key": "hint.request",
+   "Text": "Click to take your reward"
+  },
+  {
+   "Key": "request.toy",
+   "Text": "Find {1}"
+  },
+  {
+   "Key": "request.combo",
+   "Text": "Reach a {0} combo"
+  },
+  {
+   "Key": "request.hand",
+   "Text": "Open {0} gifts by hand"
+  },
+  {
+   "Key": "request.load",
+   "Text": "Grind {0} toys in one go"
+  },
+  {
+   "Key": "request.upgrade",
+   "Text": "Buy {0} upgrades"
+  },
+  {
+   "Key": "request.blast",
+   "Text": "Blast {0} gifts"
+  },
+  {
+   "Key": "request.golden",
+   "Text": "Find {0} golden toys"
+  },
+  {
+   "Key": "request.locked",
+   "Text": "Open {0} locked gifts"
+  },
+  {
+   "Key": "request.runner",
+   "Text": "Catch {0} runaway gifts"
+  },
+  {
+   "Key": "shelf.title",
+   "Text": "Toy Shelf"
+  },
+  {
+   "Key": "shelf.count",
+   "Text": "{0} / {1} toys, {2} golden: all +{3}% Joy"
+  },
+  {
+   "Key": "shelf.new",
+   "Text": "New toy: {0}! Put it on the shelf"
+  },
+  {
+   "Key": "shelf.golden",
+   "Text": "Golden {0}! Put it on the shelf"
+  },
+  {
+   "Key": "event.wind.name",
+   "Text": "Flying Gifts"
+  },
+  {
+   "Key": "event.wind.start",
+   "Text": "Wind! Catch the flying gifts: they crash into the pile and burst"
+  },
+  {
+   "Key": "event.march.name",
+   "Text": "Runaway Soldiers"
+  },
+  {
+   "Key": "event.march.start",
+   "Text": "The soldiers are escaping! A soldier you catch dives into the pile and bursts"
+  },
+  {
+   "Key": "event.frost.name",
+   "Text": "Ice Blocks"
+  },
+  {
+   "Key": "event.frost.start",
+   "Text": "Everything froze! Ice you break drops onto the pile and bursts gifts"
+  },
+  {
+   "Key": "event.boiler.name",
+   "Text": "Boiling Boiler"
+  },
+  {
+   "Key": "event.boiler.start",
+   "Text": "The boiler is overflowing! Grinder doubled"
+  },
+  {
+   "Key": "event.stars.name",
+   "Text": "Star Shower"
+  },
+  {
+   "Key": "event.stars.start",
+   "Text": "Star shower! Stars you catch fall onto the pile and burst"
+  },
+  {
+   "Key": "hint.target_catch",
+   "Text": "Click to catch it!"
+  },
+  {
+   "Key": "hint.target_break",
+   "Text": "Click to break the ice"
+  },
+  {
+   "Key": "boost.stove.name",
+   "Text": "Roaring Fire"
+  },
+  {
+   "Key": "boost.stove.text",
+   "Text": "The fire is roaring! The grinder got stronger"
+  },
+  {
+   "Key": "hud.sack",
+   "Text": "Sack"
+  },
+  {
+   "Key": "hint.trash",
+   "Text": "Click to fill your sack with paper"
+  },
+  {
+   "Key": "hint.sack_full",
+   "Text": "Your sack is full: empty it into the fireplace"
+  },
+  {
+   "Key": "hint.stove",
+   "Text": "Click to empty your sack into the fireplace"
+  },
+  {
+   "Key": "hint.stove_empty",
+   "Text": "The fireplace wants paper: gather the paper on the floor into your sack"
+  },
+  {
+   "Key": "trash.messy",
+   "Text": "The floor is full of paper, you're slower!"
+  },
+  {
+   "Key": "trash.sack_full",
+   "Text": "Sack full: empty it into the fireplace"
+  },
+  {
+   "Key": "trash.sack_empty",
+   "Text": "Sack empty: gather paper"
+  },
+  {
+   "Key": "hint.shelf_put",
+   "Text": "Click to put the toy on the shelf"
+  },
+  {
+   "Key": "hint.shelf_golden",
+   "Text": "Click to put the golden toy on the shelf"
+  },
+  {
+   "Key": "shelf.set_done",
+   "Text": "Set complete: {0}! {1}"
+  },
+  {
+   "Key": "shelf.set.cookies.name",
+   "Text": "Cookies"
+  },
+  {
+   "Key": "shelf.set.cookies.text",
+   "Text": "Your bag grew by 20%"
+  },
+  {
+   "Key": "shelf.set.ornaments.name",
+   "Text": "Tree Ornaments"
+  },
+  {
+   "Key": "shelf.set.ornaments.text",
+   "Text": "Every toy is worth 15% more"
+  },
+  {
+   "Key": "shelf.set.sweets.name",
+   "Text": "Sweets"
+  },
+  {
+   "Key": "shelf.set.sweets.text",
+   "Text": "Your combo fades 3 seconds later"
+  },
+  {
+   "Key": "shelf.set.fireside.name",
+   "Text": "Cozy Corner"
+  },
+  {
+   "Key": "shelf.set.fireside.text",
+   "Text": "The grinder works 15% faster"
+  },
+  {
+   "Key": "shelf.set.bells.name",
+   "Text": "Bells and Crackers"
+  },
+  {
+   "Key": "shelf.set.bells.text",
+   "Text": "Gifts get +2% blast chance"
+  },
+  {
+   "Key": "shelf.set.village.name",
+   "Text": "Winter Village"
+  },
+  {
+   "Key": "shelf.set.village.text",
+   "Text": "Snowstorms last 10 seconds longer"
+  },
+  {
+   "Key": "shelf.set.toyshop.name",
+   "Text": "Toy Shop"
+  },
+  {
+   "Key": "shelf.set.toyshop.text",
+   "Text": "The grinder gives 25% more Joy"
+  },
+  {
+   "Key": "upgrade.sack.name",
+   "Text": "Big Sack"
+  },
+  {
+   "Key": "upgrade.sack.description",
+   "Text": "Your paper sack holds more paper. You go to the fireplace less often, and the fire roars more when you do."
+  },
+  {
+   "Key": "upgrade.sack.value",
+   "Text": "{0:0} paper"
+  },
+  {
+   "Key": "upgrade.magnet.name",
+   "Text": "Paper Magnet"
+  },
+  {
+   "Key": "upgrade.magnet.description",
+   "Text": "When you pick up a paper ball, the balls around it fly into your sack too. Every level pulls from farther away."
+  },
+  {
+   "Key": "upgrade.magnet.value",
+   "Text": "{0:0.#} meters"
+  },
+  {
+   "Key": "upgrade.magnet.level.0",
+   "Text": "One by one"
+  },
+  {
+   "Key": "upgrade.stove_time.name",
+   "Text": "Long-Burning Fire"
+  },
+  {
+   "Key": "upgrade.stove_time.description",
+   "Text": "Every piece of paper burns longer and the fire can stay roaring longer: from 4 minutes to 6, then 8."
+  },
+  {
+   "Key": "upgrade.stove_time.value",
+   "Text": "x{0:0.##} burn time"
+  },
+  {
+   "Key": "upgrade.bellows.name",
+   "Text": "Bellows"
+  },
+  {
+   "Key": "upgrade.bellows.description",
+   "Text": "While the fire roars the grinder gives more Joy: 1.75 times instead of 1.5, then 2 times."
+  },
+  {
+   "Key": "upgrade.bellows.value",
+   "Text": "x{0:0.##} fire power"
+  },
+  {
+   "Key": "ending.restart",
+   "Text": "Start over"
+  },
+  {
+   "Key": "upgrade.lucky.name",
+   "Text": "Lucky Pack"
+  },
+  {
+   "Key": "upgrade.lucky.description",
+   "Text": "A gift you open by hand sometimes holds two toys. The second flies straight to the grinder and takes no room in your bag."
+  },
+  {
+   "Key": "upgrade.lucky.value",
+   "Text": "{0:0.#}% chance"
+  },
+  {
+   "Key": "upgrade.twin.name",
+   "Text": "Twin Hands"
+  },
+  {
+   "Key": "upgrade.twin.description",
+   "Text": "When you open a gift by hand, sometimes the nearest gift in the pile opens by itself too."
+  },
+  {
+   "Key": "upgrade.twin.value",
+   "Text": "{0:0.#}% chance"
+  },
+  {
+   "Key": "upgrade.giant_power.name",
+   "Text": "Giant Shears"
+  },
+  {
+   "Key": "upgrade.giant_power.description",
+   "Text": "Every stroke you land on the Giant Gift at the end of a floor is many times stronger; you cut the giant ribbon sooner."
+  },
+  {
+   "Key": "upgrade.giant_power.value",
+   "Text": "x{0:0.##} Giant Gift power"
+  },
+  {
+   "Key": "upgrade.auto_feed.name",
+   "Text": "Auto Grind"
+  },
+  {
+   "Key": "upgrade.auto_feed.description",
+   "Text": "Your bag empties by itself when you get near the grinder; no click needed."
+  },
+  {
+   "Key": "upgrade.auto_feed.value",
+   "Text": "{0:0.##}"
+  },
+  {
+   "Key": "upgrade.auto_feed.level.0",
+   "Text": "By hand"
+  },
+  {
+   "Key": "upgrade.auto_feed.level.1",
+   "Text": "Automatic"
+  },
+  {
+   "Key": "upgrade.conveyor.name",
+   "Text": "Conveyor Belt"
+  },
+  {
+   "Key": "upgrade.conveyor.description",
+   "Text": "A candy-striped belt is set up next to the grinder. It carries the toys in your bag to the grinder wherever you are."
+  },
+  {
+   "Key": "upgrade.conveyor.value",
+   "Text": "{0:0.#} toys per second"
+  },
+  {
+   "Key": "upgrade.sweeper.name",
+   "Text": "Sweeper Elf"
+  },
+  {
+   "Key": "upgrade.sweeper.description",
+   "Text": "An elf in a red apron picks up the paper on the floor and throws it into the fireplace. The fire keeps roaring without your help."
+  },
+  {
+   "Key": "upgrade.sweeper.value",
+   "Text": "x{0:0.##} speed"
+  },
+  {
+   "Key": "hint.book",
+   "Text": "Click to open the collection book"
+  },
+  {
+   "Key": "hint.book_close",
+   "Text": "Click to close the book"
+  },
+  {
+   "Key": "book.title",
+   "Text": "Collection Book"
+  },
+  {
+   "Key": "book.set",
+   "Text": "{0}: {1}"
+  },
+  {
+   "Key": "book.set_done",
+   "Text": "{0} (complete): {1}"
+  },
+  {
+   "Key": "book.footer",
+   "Text": "Green ones wait for the shelf, ??? not found yet"
+  },
+  {
+   "Key": "found.new",
+   "Text": "New toy!"
+  },
+  {
+   "Key": "found.golden",
+   "Text": "Golden toy!"
+  },
+  {
+   "Key": "found.name",
+   "Text": "{0}: don't forget to shelve it"
+  },
+  {
+   "Key": "boost.event_all.name",
+   "Text": "Perfect Hunt"
+  },
+  {
+   "Key": "boost.event_all.text",
+   "Text": "You caught them all! Toys are worth double for 60 seconds"
+  },
+  {
+   "Key": "boost.event_miss.name",
+   "Text": "Missed Chance"
+  },
+  {
+   "Key": "boost.event_miss.text",
+   "Text": "You missed some! Toys are worth 30% less for 45 seconds"
+  },
+  {
+   "Key": "boost.frost_miss.name",
+   "Text": "Frozen Hall"
+  },
+  {
+   "Key": "boost.frost_miss.text",
+   "Text": "Ice was left! You walk and grind slowly for 45 seconds"
+  },
+  {
+   "Key": "event.scored",
+   "Text": "Event over: {0} / {1} caught, +{2} Joy"
+  },
+  {
+   "Key": "book.about",
+   "Text": "Every new toy that comes out of a gift goes into this book. Dark pictures are the ones not found yet.\n\nA toy you just found waits next to the shelf: look at its glowing spot on the shelf and click. Every toy on the shelf makes all toys worth 1% more, its golden version 2%.\n\nWhen every toy on a page is on the shelf, that set's reward is yours for good."
+  },
+  {
+   "Key": "book.previous",
+   "Text": "Back"
+  },
+  {
+   "Key": "book.next",
+   "Text": "Next"
+  },
+  {
+   "Key": "book.stamp",
+   "Text": "Done!"
+  },
+  {
+   "Key": "book.waiting",
+   "Text": "Shelve it!"
+  },
+  {
+   "Key": "book.golden",
+   "Text": "Golden {0}"
+  },
+  {
+   "Key": "book.unknown",
+   "Text": "???"
+  },
+  {
+   "Key": "found.set",
+   "Text": "{0}  {1} / {2}"
+  },
+  {
+   "Key": "event.live",
+   "Text": "{0}:  {1} / {2} caught  ·  {3} s"
+  },
+  {
+   "Key": "event.live_time",
+   "Text": "{0}  ·  {1} s"
+  },
+  {
+   "Key": "event.result_all",
+   "Text": "Perfect!"
+  },
+  {
+   "Key": "event.result",
+   "Text": "Event over"
+  },
+  {
+   "Key": "event.result_count",
+   "Text": "{0} / {1} caught"
+  },
+  {
+   "Key": "event.result_line",
+   "Text": "{0} / {1} caught. {2}"
+  },
+  {
+   "Key": "event.result_joy",
+   "Text": "+{0} Joy"
+  },
+  {
+   "Key": "menu.continue",
+   "Text": "Continue"
+  },
+  {
+   "Key": "menu.new",
+   "Text": "New Game"
+  },
+  {
+   "Key": "menu.settings",
+   "Text": "Settings"
+  },
+  {
+   "Key": "menu.quit",
+   "Text": "Quit"
+  },
+  {
+   "Key": "menu.new_ask",
+   "Text": "Your saved game will be deleted and a new game will start from the beginning. Are you sure?"
+  },
+  {
+   "Key": "menu.yes",
+   "Text": "Yes"
+  },
+  {
+   "Key": "menu.no",
+   "Text": "Cancel"
+  },
+  {
+   "Key": "menu.paused",
+   "Text": "Paused"
+  },
+  {
+   "Key": "menu.resume",
+   "Text": "Resume"
+  },
+  {
+   "Key": "menu.restart",
+   "Text": "Start Over"
+  },
+  {
+   "Key": "menu.restart_ask",
+   "Text": "All your progress will be deleted and the game will start again from the attic. Are you sure?"
+  },
+  {
+   "Key": "menu.main",
+   "Text": "Main Menu"
+  },
+  {
+   "Key": "menu.quit_game",
+   "Text": "Quit Game"
+  },
+  {
+   "Key": "settings.title",
+   "Text": "Settings"
+  },
+  {
+   "Key": "settings.master",
+   "Text": "Master volume"
+  },
+  {
+   "Key": "settings.music",
+   "Text": "Music"
+  },
+  {
+   "Key": "settings.sfx",
+   "Text": "Effects"
+  },
+  {
+   "Key": "settings.look",
+   "Text": "Mouse sensitivity"
+  },
+  {
+   "Key": "settings.fullscreen",
+   "Text": "Full screen"
+  },
+  {
+   "Key": "settings.back",
+   "Text": "Back"
+  },
+  {
+   "Key": "settings.language",
+   "Text": "Language"
+  },
+  {
+   "Key": "settings.turkish",
+   "Text": "Türkçe"
+  },
+  {
+   "Key": "settings.english",
+   "Text": "English"
+  }
+ ]
+}

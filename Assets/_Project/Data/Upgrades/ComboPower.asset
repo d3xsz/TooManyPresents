@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fba3f426a33f654695a845459828744, type: 3}
+  m_Name: ComboPower
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.UpgradeDefinition
+  _id: combo_power
+  _levels:
+  - Floor: 1
+    Cost: 1300
+  - Floor: 1
+    Cost: 8600
+  - Floor: 1
+    Cost: 1400000
+  - Floor: 2
+    Cost: 39000000
+  - Floor: 2
+    Cost: 240000000
+  - Floor: 4
+    Cost: 310000000000
+  - Floor: 4
+    Cost: 2600000000000
+  _effect: {fileID: 11400000, guid: 663c0d3e64e802845a462becaa031f44, type: 2}
+  _requires: {fileID: 11400000, guid: 3280feebfae9cbd47b5d3e1d6e453ada, type: 2}
+  _requiredLevel: 1
+  _branch: 0
+  _treePosition: {x: -3, y: 1}

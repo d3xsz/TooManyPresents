@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5834267df6875744ab5274b10ea7aefd, type: 3}
+  m_Name: Ribboned_Workshop
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.GiftBoxType
+  _id: ribboned
+  _weight: 23
+  _strokeCount: 8
+  _startsSnowstorm: 0
+  _blastCount: 0
+  _innerBoxes: 0
+  _innerScale: 0.78
+  _needsKey: 0
+  _hops: 0
+  _toys:
+  - Toy: {fileID: 11400000, guid: 1fec1f05b6c42dc42a86a06fd7335375, type: 2}
+    Weight: 26
+  - Toy: {fileID: 11400000, guid: f41cc8027e9b7264fb80cfb123bff6cd, type: 2}
+    Weight: 26
+  - Toy: {fileID: 11400000, guid: 40e8ad05f7c707741a433f1a28c89191, type: 2}
+    Weight: 22
+  - Toy: {fileID: 11400000, guid: f2b12c40f809a934da3d4f7acd425964, type: 2}
+    Weight: 14
+  - Toy: {fileID: 11400000, guid: 04f0feb98c117b746bc6505f39299bbf, type: 2}
+    Weight: 8
+  - Toy: {fileID: 11400000, guid: d7a9cd397d2eece40872cd0150cd2c5c, type: 2}
+    Weight: 4
+  _prefab: {fileID: 5029907103953425587, guid: 30708a4f4bc966242b759a5bda74c924, type: 3}
+  _shapes:
+  - {fileID: 11400000, guid: ca2dd5e1d1395ce4bade2a7e0682be94, type: 2}
+  - {fileID: 11400000, guid: 953d448143d80b04b9f6fa085f49d653, type: 2}
+  - {fileID: 11400000, guid: a4ee4277554f7854180bdb2ac7d681c9, type: 2}
+  - {fileID: 11400000, guid: 3a1f6be18aed92545b34dd5bf584fcb4, type: 2}
+  _looks:
+  - Wrap: {fileID: 2100000, guid: 6d24e5a1bcf999544a1c4573a78f88f5, type: 2}
+    Ribbon: {fileID: 2100000, guid: c34ae2c50e9ad8b4fa57a0d5c22b4a93, type: 2}
+  - Wrap: {fileID: 2100000, guid: 09ade326b27cc1341b1159ec3aed1f4f, type: 2}
+    Ribbon: {fileID: 2100000, guid: c34ae2c50e9ad8b4fa57a0d5c22b4a93, type: 2}
+  _size: 0.41
+  _heldScale: 1.1
+  _openJingle: {fileID: 0}

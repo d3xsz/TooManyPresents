@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fba3f426a33f654695a845459828744, type: 3}
+  m_Name: Conveyor
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.UpgradeDefinition
+  _id: conveyor
+  _levels:
+  - Floor: 1
+    Cost: 140000
+  - Floor: 2
+    Cost: 28000000
+  - Floor: 3
+    Cost: 4000000000
+  - Floor: 4
+    Cost: 72000000000
+  _effect: {fileID: 11400000, guid: 9d275015f8f9c8d488375bbad85bfbdf, type: 2}
+  _requires: {fileID: 11400000, guid: 756a815b518e83e41a3398ba84933983, type: 2}
+  _requiredLevel: 1
+  _branch: 2
+  _treePosition: {x: 5, y: 0}

@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a09791e0f15ded243a6d04a28dd08ca2, type: 3}
+  m_Name: Cube
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.GiftShape
+  _size: {x: 1, y: 0.97, z: 1}
+  _mesh: {fileID: 4300000, guid: 56a037d64bb91ec4a973b08b947594ef, type: 2}
+  _ribbonMesh: {fileID: 4300000, guid: 09c6a55f0fbafcf43ba758986bb8418a, type: 2}

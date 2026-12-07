@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bec43d98e5bee3247ad035a77061dc22, type: 3}
+  m_Name: 5_GroundFloor_Pile
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.PileConfig
+  _totalGifts: 10000
+  _types:
+  - {fileID: 11400000, guid: 4b599289cc1ec4f4591cde578d0d5e3d, type: 2}
+  - {fileID: 11400000, guid: 7319bb05f103fcd419f7a6b22859fd37, type: 2}
+  - {fileID: 11400000, guid: 11369a13d7046d2458b9fb970108037c, type: 2}
+  - {fileID: 11400000, guid: 041b44a4c08e5cf4ab7f242ab1f41d37, type: 2}
+  - {fileID: 11400000, guid: 9bcb3207b0f764446a32816421458735, type: 2}
+  - {fileID: 11400000, guid: f7f55d4bc6ad16648a5a0afc91409142, type: 2}
+  - {fileID: 11400000, guid: 355ec13fa5fe96946b97260bd41ec1be, type: 2}
+  - {fileID: 11400000, guid: 1cd984e184373534ab1152ce343ea050, type: 2}
+  _cellSize: 0.42
+  _radius: {x: 7, y: 7.5}
+  _profile: 0.75
+  _twist: 5
+  _shift: 0.012
+  _maxStep: 3
+  _rollsPerSecond: 30
+  _playerSpace: 0.9
+  _boxPool: 48
+  _lingerSeconds: 0.6

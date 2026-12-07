@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 991a4ea08862caf4f9908b0eca5e5bac, type: 3}
+  m_Name: SnowGlobe
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.ToyType
+  _id: snow_globe
+  _value: 25
+  _mesh: {fileID: 4300000, guid: 8c8877c404066fd4eb21c9cfdbfe4458, type: 2}
+  _materials:
+  - {fileID: 2100000, guid: 011556fc14ae0b54d927a83222954ead, type: 2}
+  - {fileID: 2100000, guid: 347e70174f2ffc4448a1580b4d64377a, type: 2}
+  _icon: {fileID: 841923982140712990, guid: 16379c89f68950e40a8512ec48998200, type: 3}

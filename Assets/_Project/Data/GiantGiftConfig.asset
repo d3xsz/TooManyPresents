@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3046e7a0e4d31894c8eac007ab9c575e, type: 3}
+  m_Name: GiantGiftConfig
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.GiantGiftConfig
+  _playerSpace: 2
+  _fallSeconds: 1.1
+  _strokeCount: 90
+  _minStrokes: 24
+  _strokeSeconds: 0.13
+  _toys: 100
+  _toysWorth: 3
+  _keys: 0
+  _burstSeconds: 2.4

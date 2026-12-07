@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fba3f426a33f654695a845459828744, type: 3}
+  m_Name: Strength
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.UpgradeDefinition
+  _id: strength
+  _levels:
+  - Floor: 1
+    Cost: 140
+  - Floor: 1
+    Cost: 1700
+  - Floor: 1
+    Cost: 7900
+  - Floor: 1
+    Cost: 130000
+  - Floor: 2
+    Cost: 23000000
+  - Floor: 2
+    Cost: 78000000
+  - Floor: 3
+    Cost: 2200000000
+  - Floor: 3
+    Cost: 4800000000
+  - Floor: 4
+    Cost: 25000000000
+  - Floor: 4
+    Cost: 490000000000
+  _effect: {fileID: 11400000, guid: df1c0e41afd228144bf83cb39bbb5c55, type: 2}
+  _requires: {fileID: 11400000, guid: 790cefead3f1bdb4f84444fa7b2ddc96, type: 2}
+  _requiredLevel: 2
+  _branch: 0
+  _treePosition: {x: 0, y: 1}

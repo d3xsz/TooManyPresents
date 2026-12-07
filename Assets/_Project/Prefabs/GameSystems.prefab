@@ -1,0 +1,239 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &2788280502528345202
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 996292923380517074}
+  - component: {fileID: 3998895711551723263}
+  - component: {fileID: 9026492236114612223}
+  - component: {fileID: 4332783191484381671}
+  - component: {fileID: 6418551950710132418}
+  - component: {fileID: 8619650463799776413}
+  - component: {fileID: 6473541979412949695}
+  - component: {fileID: 1252031294207606228}
+  - component: {fileID: 2621130230974991736}
+  - component: {fileID: 7141503821376709432}
+  - component: {fileID: 5239439160727819469}
+  m_Layer: 0
+  m_Name: GameSystems
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &996292923380517074
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2788280502528345202}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &3998895711551723263
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2788280502528345202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8b8a929b305845a4dbb7d5c8123e9ac8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.EconomySystem
+  _config: {fileID: 11400000, guid: 0f30f91653309824c86dab7e09cd04c0, type: 2}
+--- !u!114 &9026492236114612223
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2788280502528345202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6a7374db34970545b33cd6c12044f27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.GameBootstrap
+  _floors: {fileID: 0}
+  _blast: {fileID: 0}
+  _keys: {fileID: 0}
+  _economy: {fileID: 3998895711551723263}
+  _upgrades: {fileID: 8619650463799776413}
+  _boosts: {fileID: 0}
+  _events: {fileID: 0}
+  _playTime: {fileID: 6418551950710132418}
+  _autoSave: {fileID: 4332783191484381671}
+  _pile: {fileID: 0}
+  _player: {fileID: 0}
+  _interactor: {fileID: 0}
+  _hands: {fileID: 0}
+  _grinder: {fileID: 0}
+  _conveyor: {fileID: 0}
+  _slot: {fileID: 0}
+  _requests: {fileID: 0}
+  _shelf: {fileID: 0}
+  _elves: []
+  _golden: {fileID: 0}
+  _hatch: {fileID: 0}
+  _giant: {fileID: 0}
+  _trash: {fileID: 0}
+  _stove: {fileID: 0}
+  _sweeper: {fileID: 0}
+--- !u!114 &4332783191484381671
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2788280502528345202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a57a8e928d85e6b4d88c42484acc1974, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.AutoSave
+  _intervalSeconds: 30
+--- !u!114 &6418551950710132418
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2788280502528345202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ae9a49cc90d2da428c8c78fbb8aba0a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.PlayTime
+--- !u!114 &8619650463799776413
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2788280502528345202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc02d03f92d1d274d951c1bc321316a6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.UpgradeSystem
+  _definitions:
+  - {fileID: 11400000, guid: 790cefead3f1bdb4f84444fa7b2ddc96, type: 2}
+  - {fileID: 11400000, guid: 07208cff0eefc654eb92339a14cb44e1, type: 2}
+  - {fileID: 11400000, guid: e23e94c75f7cc6641bde91bc993bdbb2, type: 2}
+  - {fileID: 11400000, guid: a7aef79c9aa2e58449821398067268a5, type: 2}
+  - {fileID: 11400000, guid: 380f68c59bfed474faf787db9b390bc8, type: 2}
+  - {fileID: 11400000, guid: 834723b496741d244ad1f352422dabb2, type: 2}
+  - {fileID: 11400000, guid: 3280feebfae9cbd47b5d3e1d6e453ada, type: 2}
+  - {fileID: 11400000, guid: b927f74548c9daa4dbb07a310cfc0456, type: 2}
+  - {fileID: 11400000, guid: a7b1b04e8f6cf3f45a04a14ec41bb9d0, type: 2}
+  - {fileID: 11400000, guid: ece85d67eecd83e46b67ae96a663aed5, type: 2}
+  - {fileID: 11400000, guid: cee6f0a767688984ca9aee5dc416e7bc, type: 2}
+  - {fileID: 11400000, guid: dfda944cff0961e4f897e2a3d31c52cc, type: 2}
+  - {fileID: 11400000, guid: eed13ca5cc9f18e4bba4c5fc2af40afd, type: 2}
+  - {fileID: 11400000, guid: 1828434059e9bc344b84434df2cbe3c1, type: 2}
+  - {fileID: 11400000, guid: 180ba850cf0611047a73b683dfac9d2b, type: 2}
+  - {fileID: 11400000, guid: 12343e6d270f91c48b9b682cc72cd5fb, type: 2}
+  - {fileID: 11400000, guid: 24be3f32ea905a149a9211863e9e99da, type: 2}
+  - {fileID: 11400000, guid: 0557b45db7ed43e4b86e4817c7b62e9a, type: 2}
+  - {fileID: 11400000, guid: 0eea0e137c6bfa1409ce7d0ecafc35c6, type: 2}
+  - {fileID: 11400000, guid: 160d0a8b362abfb4a8422c1c38faf89f, type: 2}
+  - {fileID: 11400000, guid: 52f5f6bff44a62a46b2347f808b79995, type: 2}
+  - {fileID: 11400000, guid: be6fa0ee4e8177443b5442e6ced8039e, type: 2}
+  - {fileID: 11400000, guid: 80cd0ad930cfae74e8df1423141a0d95, type: 2}
+  - {fileID: 11400000, guid: 64305f723f5c20a46a68198ba3a07567, type: 2}
+  - {fileID: 11400000, guid: 72fa6e8d3e0347540846b5ad86d0284b, type: 2}
+  - {fileID: 11400000, guid: 3f7239df116b10c44bded24dcf8333bc, type: 2}
+  - {fileID: 11400000, guid: d05e84dcb7b065f4cb460f6187e5929a, type: 2}
+  - {fileID: 11400000, guid: 3bd938fb7511fe94d891f3fd1fa5cf6a, type: 2}
+  - {fileID: 11400000, guid: 5d09ff4a9662da042a1db4d63b49eafc, type: 2}
+  - {fileID: 11400000, guid: c3152f8114007c64facaced7cad87ab1, type: 2}
+  - {fileID: 11400000, guid: 62c79514519923a43bb63199772a780f, type: 2}
+  - {fileID: 11400000, guid: 78813b10c3d05f741b02a138be007d1d, type: 2}
+  - {fileID: 11400000, guid: 1fb169b3d6f58b44ca7fecc1858cdd63, type: 2}
+  - {fileID: 11400000, guid: c921f3f05373c8341845933d8eb06aec, type: 2}
+  - {fileID: 11400000, guid: 756a815b518e83e41a3398ba84933983, type: 2}
+  - {fileID: 11400000, guid: 9f804af4ebaab9c4e8f9485f3018d3e6, type: 2}
+  - {fileID: 11400000, guid: bfcadb92e26eea24d92d512472084106, type: 2}
+--- !u!114 &6473541979412949695
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2788280502528345202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b82635680fca8954d906e1ae340f2f9c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.FloorSystem
+  _config: {fileID: 11400000, guid: 621c2d13ed1fb774f8d461a5e9431af9, type: 2}
+  _autoSave: {fileID: 4332783191484381671}
+--- !u!114 &1252031294207606228
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2788280502528345202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 595ceda2ff192844db18c4c65e765515, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.GiftBlast
+  _config: {fileID: 11400000, guid: 1cfc8425bafcce741a62e847ee0e5ba2, type: 2}
+  _pile: {fileID: 0}
+  _grinder: {fileID: 0}
+--- !u!114 &2621130230974991736
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2788280502528345202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 813bd65ef16be474b914bab82b923b29, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.KeyRing
+  _config: {fileID: 11400000, guid: dd6d56924763d5a48b8c30efe72ef8bd, type: 2}
+--- !u!114 &7141503821376709432
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2788280502528345202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7872f3ea584b874385590f6ed1d73c8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.RunawayGifts
+  _config: {fileID: 11400000, guid: dd6d56924763d5a48b8c30efe72ef8bd, type: 2}
+  _pile: {fileID: 0}
+  _eye: {fileID: 0}
+--- !u!114 &5239439160727819469
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2788280502528345202}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c160732c63742514ab6204c611a69766, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.BoostSystem
+  _saved:
+  - {fileID: 11400000, guid: 20ffc449b101a5b4fabec3c86158cd3c, type: 2}

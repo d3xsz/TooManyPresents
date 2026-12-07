@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ccaf38bc54a305f44a537ce6c1d28d54, type: 3}
+  m_Name: 5_GroundFloor
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.FloorConfig
+  _nameKey: floor.5.name
+  _pile: {fileID: 11400000, guid: 2934c19a272a09943b88abacb9b8bff2, type: 2}
+  _toyValue: 23
+  _toughness: 400
+  _event: {fileID: 11400000, guid: d8c2d9a3b1f50e145b0c83c7e165f481, type: 2}

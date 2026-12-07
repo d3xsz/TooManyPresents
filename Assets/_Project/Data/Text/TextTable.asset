@@ -1,0 +1,1121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 62066a14497db574eae7a4206080c3a3, type: 3}
+  m_Name: TextTable
+  m_EditorClassIdentifier: Noel.Core::Noel.Core.TextTable
+  _entries:
+  - Key: hud.joy
+    Text: "Ne\u015Fe"
+    English: Joy
+  - Key: hud.gifts_left
+    Text: Kalan Hediye
+    English: Gifts Left
+  - Key: hud.combo
+    Text: Kombo {0}
+    English: Combo {0}
+  - Key: hud.snowstorm
+    Text: "Kar f\u0131rt\u0131nas\u0131!"
+    English: Snowstorm!
+  - Key: shop.title
+    Text: "Geli\u015Ftirme A\u011Fac\u0131"
+    English: Upgrade Tree
+  - Key: shop.open_hint
+    Text: "Geli\u015Ftirmeler"
+    English: Upgrades
+  - Key: shop.level
+    Text: Seviye {0} / {1}
+    English: Level {0} / {1}
+  - Key: shop.cost
+    Text: "{0} Ne\u015Fe"
+    English: '{0} Joy'
+  - Key: shop.maxed
+    Text: Tamam
+    English: Done
+  - Key: golden.ribbons
+    Text: "Alt\u0131n Kurdele  {0} / {1}"
+    English: Golden Ribbon  {0} / {1}
+  - Key: golden.ribbon_found
+    Text: "Bir par\xE7a alt\u0131n kurdele! Y\u0131\u011F\u0131n\u0131n i\xE7indeki par\u0131lt\u0131 g\xFC\xE7leniyor."
+    English: A piece of golden ribbon! The glow inside the pile grows stronger.
+  - Key: golden.appeared
+    Text: "Y\u0131\u011F\u0131n\u0131n tepesinde alt\u0131n bir \u015Fey var!"
+    English: Something golden sits on top of the pile!
+  - Key: ending.title
+    Text: Mutlu Noeller, Noel Baba!
+    English: Merry Christmas, Santa!
+  - Key: ending.thanks
+    Text: "Buradaki her hediye bir te\u015Fekk\xFCrd\xFC.\nBu da senin i\xE7in: oynad\u0131\u011F\u0131n i\xE7in te\u015Fekk\xFCrler!"
+    English: 'Every gift here was a thank-you.
+
+      This one is for you: thanks for playing!'
+  - Key: ending.gifts
+    Text: "A\xE7\u0131lan hediye: {0}"
+    English: 'Gifts opened: {0}'
+  - Key: ending.time
+    Text: "S\xFCre: {0}"
+    English: 'Time: {0}'
+  - Key: ending.continue
+    Text: "Hediye a\xE7maya devam et"
+    English: Keep opening gifts
+  - Key: toy.candy_cane
+    Text: "Baston \u015Feker"
+    English: Candy cane
+  - Key: toy.cookie
+    Text: Kurabiye
+    English: Cookie
+  - Key: toy.ball
+    Text: Cam top
+    English: Glass bauble
+  - Key: toy.bell
+    Text: "\xC7\u0131ng\u0131rak"
+    English: Jingle bell
+  - Key: toy.mug
+    Text: "Kakao kupas\u0131"
+    English: Cocoa mug
+  - Key: toy.gingerbread
+    Text: Zencefilli adam
+    English: Gingerbread man
+  - Key: toy.hat
+    Text: "Noel \u015Fapkas\u0131"
+    English: Santa hat
+  - Key: toy.teddy
+    Text: "Oyuncak ay\u0131"
+    English: Teddy bear
+  - Key: toy.nutcracker
+    Text: "F\u0131nd\u0131kk\u0131ran"
+    English: Nutcracker
+  - Key: toy.train
+    Text: Oyuncak tren
+    English: Toy train
+  - Key: toy.snow_globe
+    Text: "Kar k\xFCresi"
+    English: Snow globe
+  - Key: toy.ginger_house
+    Text: Zencefilli ev
+    English: Gingerbread house
+  - Key: toy.sleigh
+    Text: "Alt\u0131n k\u0131zak"
+    English: Golden sleigh
+  - Key: hud.bag
+    Text: "\xC7anta"
+    English: Bag
+  - Key: hint.take
+    Text: "Bir hediyeye t\u0131kla ve al"
+    English: Click a gift to take it
+  - Key: hint.tear
+    Text: "T\u0131kla, t\u0131kla, t\u0131kla: y\u0131rt k\xE2\u011F\u0131d\u0131!"
+    English: 'Click, click, click: tear the paper!'
+  - Key: hint.hold
+    Text: "A\xE7maya devam etmek i\xE7in bas\u0131l\u0131 tut"
+    English: Hold to keep opening
+  - Key: hint.collect
+    Text: "T\u0131kla, oyuncak \xE7antaya girsin"
+    English: Click to put the toy in your bag
+  - Key: hint.bag_full
+    Text: "\xC7antan doldu! Oyuncaklar\u0131 Ne\u015Fe \xD6\u011F\xFCt\xFCc\xFC'ye g\xF6t\xFCr"
+    English: Your bag is full! Take the toys to the Joy Grinder
+  - Key: hint.grinder
+    Text: "T\u0131kla, oyuncaklar\u0131 makineye at"
+    English: Click to throw the toys into the machine
+  - Key: shop.locked
+    Text: "\xD6nce {0}, seviye {1}"
+    English: First {0}, level {1}
+  - Key: shop.locked_cost
+    Text: Kilitli
+    English: Locked
+  - Key: shop.change
+    Text: "\u015Eimdi: {0}\nSonraki seviye: {1}"
+    English: 'Now: {0}
+
+      Next level: {1}'
+  - Key: upgrade.tool.name
+    Text: "Daha \u0130yi Alet"
+    English: Better Tool
+  - Key: upgrade.tool.description
+    Text: "Yeni bir alet al\u0131rs\u0131n. Daha g\xFC\xE7l\xFC alet, hediyeyi daha az vuru\u015Fla a\xE7ar. Alt katlardaki kutular daha serttir, oralarda iyi alet \u015Fart."
+    English: You get a new tool. A stronger tool opens a gift in fewer strokes. Boxes on the lower floors are tougher; you'll need a good tool there.
+  - Key: upgrade.tool.value
+    Text: '{0:0.##}'
+    English: '{0:0.##}'
+  - Key: upgrade.tool.level.0
+    Text: "\xC7\u0131plak el"
+    English: Bare hands
+  - Key: upgrade.tool.level.1
+    Text: "S\u0131cak eldiven"
+    English: Warm gloves
+  - Key: upgrade.tool.level.2
+    Text: "Mektup a\xE7aca\u011F\u0131"
+    English: Letter opener
+  - Key: upgrade.tool.level.3
+    Text: Makas
+    English: Scissors
+  - Key: upgrade.tool.level.4
+    Text: "Alt\u0131n makas"
+    English: Golden scissors
+  - Key: upgrade.tool.level.5
+    Text: "Sihirli de\u011Fnek"
+    English: Magic wand
+  - Key: upgrade.hold.name
+    Text: "S\u0131k\u0131 Tutu\u015F"
+    English: Firm Grip
+  - Key: upgrade.hold.description
+    Text: "Tek tek t\u0131klamak yerine farenin sol tu\u015Funu bas\u0131l\u0131 tut: vuru\u015Flar kendili\u011Finden gelir. Her seviyede saniyede daha \xE7ok vurursun."
+    English: 'Hold the left mouse button instead of clicking each time: the strokes come on their own. Every level adds more strokes per second.'
+  - Key: upgrade.hold.value
+    Text: "saniyede {0:0.#} vuru\u015F"
+    English: '{0:0.#} strokes per second'
+  - Key: upgrade.hold.level.0
+    Text: "Sadece t\u0131klama"
+    English: Clicking only
+  - Key: upgrade.quick_hands.name
+    Text: "\xC7abuk Eller"
+    English: Quick Hands
+  - Key: upgrade.quick_hands.description
+    Text: "T\u0131klad\u0131\u011F\u0131n hediye y\u0131\u011F\u0131ndan eline daha \xE7abuk gelir. Arka arkaya hediye a\xE7arken daha az beklersin."
+    English: The gift you click comes from the pile to your hands faster. Less waiting when you open gifts one after another.
+  - Key: upgrade.quick_hands.value
+    Text: '{0:0.##} saniye'
+    English: '{0:0.##} seconds'
+  - Key: upgrade.bag.name
+    Text: "B\xFCy\xFCk \xC7anta"
+    English: Big Bag
+  - Key: upgrade.bag.description
+    Text: "\xC7antana daha \xE7ok oyuncak s\u0131\u011Far. Dolmadan daha \xE7ok hediye a\xE7ar, makineye daha az gidersin."
+    English: More toys fit in your bag. You open more gifts before it fills and walk to the machine less often.
+  - Key: upgrade.bag.value
+    Text: '{0:0} oyuncak'
+    English: '{0:0} toys'
+  - Key: upgrade.auto_collect.name
+    Text: "M\u0131knat\u0131sl\u0131 \xC7anta"
+    English: Magnetic Bag
+  - Key: upgrade.auto_collect.description
+    Text: "Hediyeden \xE7\u0131kan oyuncak, sen t\u0131klamadan \xE7antana atlar. Hemen s\u0131radaki hediyeye ge\xE7ersin."
+    English: The toy from a gift jumps into your bag without a click. You go straight on to the next gift.
+  - Key: upgrade.auto_collect.value
+    Text: '{0:0.##}'
+    English: '{0:0.##}'
+  - Key: upgrade.auto_collect.level.0
+    Text: Elle
+    English: By hand
+  - Key: upgrade.auto_collect.level.1
+    Text: "Kendili\u011Finden"
+    English: Automatic
+  - Key: upgrade.grinder_power.name
+    Text: "Keskin Di\u015Fler"
+    English: Sharp Teeth
+  - Key: upgrade.grinder_power.description
+    Text: "Ne\u015Fe \xD6\u011F\xFCt\xFCc\xFC her oyuncaktan daha \xE7ok Ne\u015Fe \xE7\u0131kar\u0131r. Makineye giren her oyunca\u011Fa etki eder; en g\xFCvenli kazan\xE7 budur."
+    English: The Joy Grinder gets more Joy out of every toy. It works on every toy that goes in; the safest gain there is.
+  - Key: upgrade.grinder_power.value
+    Text: "x{0:0.##} Ne\u015Fe"
+    English: x{0:0.##} Joy
+  - Key: upgrade.grinder_size.name
+    Text: "Geni\u015F Huni"
+    English: Wide Hopper
+  - Key: upgrade.grinder_size.description
+    Text: "Makine bir seferde daha \xE7ok oyuncak \xF6\u011F\xFCt\xFCr. B\xFCy\xFCk y\xFCk daha k\xE2rl\u0131d\u0131r: 20'nin \xFCst\xFCndeki her oyuncak, b\xFCt\xFCn y\xFCke ek Ne\u015Fe katar."
+    English: 'The machine grinds more toys in one go. Big loads pay better: every toy above 20 adds extra Joy to the whole load.'
+  - Key: upgrade.grinder_size.value
+    Text: '{0:0} oyuncak'
+    English: '{0:0} toys'
+  - Key: upgrade.grinder_speed.name
+    Text: "K\u0131zg\u0131n Motor"
+    English: Hot Motor
+  - Key: upgrade.grinder_speed.description
+    Text: "Makine bir y\xFCk\xFC daha k\u0131sa s\xFCrede \xF6\u011F\xFCt\xFCr. Ne\u015Fen daha \xE7abuk gelir, s\u0131radaki y\xFCk daha az bekler."
+    English: The machine grinds a load in less time. Your Joy arrives sooner and the next load waits less.
+  - Key: upgrade.grinder_speed.value
+    Text: '{0:0.#} saniye'
+    English: '{0:0.#} seconds'
+  - Key: upgrade.first_elf.name
+    Text: "\u0130lk Elf"
+    English: First Elf
+  - Key: upgrade.first_elf.description
+    Text: "Bir elf yard\u0131ma gelir. Kendi kendine hediye a\xE7ar ve oyunca\u011F\u0131n\u0131 do\u011Frudan makineye atar. Y\u0131ld\u0131zl\u0131 hediyeleri sana b\u0131rak\u0131r. Her seviyede daha s\u0131k a\xE7ar."
+    English: An elf comes to help. It opens gifts by itself and throws the toys straight into the machine. It leaves the starred gifts to you. Every level makes it open gifts more often.
+  - Key: upgrade.first_elf.value
+    Text: '{0:0} saniyede bir hediye'
+    English: a gift every {0:0} seconds
+  - Key: upgrade.first_elf.level.0
+    Text: Elf yok
+    English: No elf
+  - Key: upgrade.elf_team.name
+    Text: "Elf Tak\u0131m\u0131"
+    English: Elf Team
+  - Key: upgrade.elf_team.description
+    Text: "Tak\u0131ma bir elf daha kat\u0131l\u0131r. Her elf ayr\u0131 \xE7al\u0131\u015F\u0131r: iki elf, iki kat hediye demektir."
+    English: 'One more elf joins the team. Every elf works on its own: two elves means twice the gifts.'
+  - Key: upgrade.elf_team.value
+    Text: '{0:0} elf'
+    English: '{0:0} elves'
+  - Key: upgrade.elf_team.level.0
+    Text: 1 elf
+    English: 1 elf
+  - Key: toy.chocolate_cookie
+    Text: "\xC7ikolatal\u0131 kurabiye"
+    English: Chocolate chip cookie
+  - Key: toy.pinecone
+    Text: Kozalak
+    English: Pinecone
+  - Key: toy.hand_bell
+    Text: "El \xE7an\u0131"
+    English: Hand bell
+  - Key: toy.ginger_heart
+    Text: Zencefilli kalp
+    English: Gingerbread heart
+  - Key: toy.red_teddy
+    Text: "Tombul ay\u0131"
+    English: Chubby bear
+  - Key: toy.firecracker
+    Text: "\u015Eeker paketi"
+    English: Christmas cracker
+  - Key: toy.snowflake_cookie
+    Text: Kar tanesi kurabiyesi
+    English: Snowflake cookie
+  - Key: toy.jam_cookie
+    Text: "Re\xE7elli kurabiye"
+    English: Jam cookie
+  - Key: toy.snowman
+    Text: Kardan adam
+    English: Snowman
+  - Key: toy.tall_snowman
+    Text: "\u015Eapkal\u0131 kardan adam"
+    English: Snowman with a hat
+  - Key: toy.wooden_sleigh
+    Text: "Ah\u015Fap k\u0131zak"
+    English: Wooden sleigh
+  - Key: toy.candle
+    Text: "S\xFCsl\xFC mum"
+    English: Fancy candle
+  - Key: toy.pie
+    Text: Minik turta
+    English: Little pie
+  - Key: toy.hot_chocolate
+    Text: "S\u0131cak \xE7ikolata"
+    English: Hot chocolate
+  - Key: toy.pudding
+    Text: Noel pudingi
+    English: Christmas pudding
+  - Key: toy.candle_arch
+    Text: Mumlu kemer
+    English: Candle arch
+  - Key: toy.fireplace
+    Text: "Minik \u015F\xF6mine"
+    English: Tiny fireplace
+  - Key: toy.star_cookie
+    Text: "Y\u0131ld\u0131z kurabiye"
+    English: Star cookie
+  - Key: toy.silver_bell
+    Text: "G\xFCm\xFC\u015F \xE7an"
+    English: Silver bell
+  - Key: toy.wreath
+    Text: "Noel \xE7elengi"
+    English: Christmas wreath
+  - Key: toy.little_tree
+    Text: "Minik \xE7am"
+    English: Little tree
+  - Key: toy.cake_tower
+    Text: "Tatl\u0131 kulesi"
+    English: Cake tower
+  - Key: floor.1.name
+    Text: "\xC7at\u0131 Kat\u0131"
+    English: Attic
+  - Key: floor.2.name
+    Text: "Oyuncak At\xF6lyesi"
+    English: Toy Workshop
+  - Key: floor.3.name
+    Text: Buz Mahzeni
+    English: Ice Cellar
+  - Key: floor.4.name
+    Text: Kazan Dairesi
+    English: Boiler Room
+  - Key: floor.5.name
+    Text: Zemin Kat
+    English: Ground Floor
+  - Key: floor.number
+    Text: Kat {0} / {1}
+    English: Floor {0} / {1}
+  - Key: floor.label
+    Text: 'Kat {0}/{1}: {2}'
+    English: 'Floor {0}/{1}: {2}'
+  - Key: hatch.unlocked
+    Text: "B\xFCt\xFCn hediyeler a\xE7\u0131ld\u0131! Geri \xE7ekil, Dev Hediye geliyor"
+    English: Every gift is open! Stand back, the Giant Gift is coming
+  - Key: hatch.locked
+    Text: "Baca kapa\u011F\u0131 kilitli: {0} hediye daha a\xE7mal\u0131s\u0131n"
+    English: 'The chimney hatch is locked: open {0} more gifts'
+  - Key: hatch.covered
+    Text: "Geri \xE7ekil: Dev Hediye buraya d\xFC\u015Fecek"
+    English: 'Stand back: the Giant Gift will land here'
+  - Key: hint.hatch
+    Text: "T\u0131kla, bacadan a\u015Fa\u011F\u0131 atla!"
+    English: Click to jump down the chimney!
+  - Key: toy.golden
+    Text: "Alt\u0131n {0}!"
+    English: Golden {0}!
+  - Key: blast.popup
+    Text: PATLAMA! +{0} hediye
+    English: BOOM! +{0} gifts
+  - Key: tree.help
+    Text: "Gez: s\xFCr\xFCkle   Yak\u0131nla\u015F: fare tekerle\u011Fi   Al: t\u0131kla   Kapat: Esc"
+    English: 'Move: drag   Zoom: mouse wheel   Buy: click   Close: Esc'
+  - Key: tree.level
+    Text: '{0}/{1}'
+    English: '{0}/{1}'
+  - Key: tree.floor
+    Text: Kat {0}
+    English: Floor {0}
+  - Key: tree.floor_long
+    Text: "{0}. katta a\xE7\u0131l\u0131r"
+    English: Opens on floor {0}
+  - Key: upgrade.strength.name
+    Text: "G\xFC\xE7l\xFC Bilek"
+    English: Strong Wrists
+  - Key: upgrade.strength.description
+    Text: "Elindeki alet ne olursa olsun her vuru\u015Fun g\xFCc\xFC \xE7arp\u0131l\u0131r. Sert kutular daha az vuru\u015Fla a\xE7\u0131l\u0131r."
+    English: Whatever tool you hold, every stroke hits harder. Tough boxes open in fewer strokes.
+  - Key: upgrade.strength.value
+    Text: "x{0:0.##} vuru\u015F g\xFCc\xFC"
+    English: x{0:0.##} stroke power
+  - Key: upgrade.reach.name
+    Text: Uzun Kollar
+    English: Long Arms
+  - Key: upgrade.reach.description
+    Text: "Daha uzaktaki hediyeleri alabilirsin. Y\u0131\u011F\u0131n\u0131n tepesine ve ortas\u0131na yakla\u015Fmadan uzan\u0131rs\u0131n."
+    English: You can take gifts from farther away. Reach the top and the middle of the pile without walking up to it.
+  - Key: upgrade.reach.value
+    Text: "x{0:0.##} uzakl\u0131k"
+    English: x{0:0.##} reach
+  - Key: upgrade.walk.name
+    Text: "\xC7evik Botlar"
+    English: Nimble Boots
+  - Key: upgrade.walk.description
+    Text: "Daha h\u0131zl\u0131 y\xFCr\xFCrs\xFCn. Y\u0131\u011F\u0131n ile Ne\u015Fe \xD6\u011F\xFCt\xFCc\xFC aras\u0131ndaki yol k\u0131sal\u0131r, hediye a\xE7maya daha \xE7ok zaman kal\u0131r."
+    English: You walk faster. The way between the pile and the Joy Grinder gets shorter, leaving more time for gifts.
+  - Key: upgrade.walk.value
+    Text: "x{0:0.##} h\u0131z"
+    English: x{0:0.##} speed
+  - Key: upgrade.combo_time.name
+    Text: "S\u0131cak Tempo"
+    English: Warm Rhythm
+  - Key: upgrade.combo_time.description
+    Text: "Elinde ara vermeden hediye a\xE7t\u0131k\xE7a kombon b\xFCy\xFCr, ara verince s\xF6ner. Bu geli\u015Ftirme s\xF6nmeyi geciktirir: makineye gidip d\xF6nene kadar kombonu koruyabilirsin."
+    English: 'Your combo grows while you open gifts by hand without a break, and fades when you stop. This upgrade slows the fade: you can keep your combo through a trip to the machine.'
+  - Key: upgrade.combo_time.value
+    Text: +{0:0.#} saniye
+    English: +{0:0.#} seconds
+  - Key: upgrade.combo_power.name
+    Text: "Kombo Ustas\u0131"
+    English: Combo Master
+  - Key: upgrade.combo_power.description
+    Text: "Kombon b\xFCy\xFCd\xFCk\xE7e elinde a\xE7t\u0131\u011F\u0131n hediyeler daha de\u011Ferli olur. Bu geli\u015Ftirme kombonun verdi\u011Fi ek de\u011Feri \xE7arpar; uzun kombo yapana \xE7ok kazand\u0131r\u0131r."
+    English: The bigger your combo, the more the gifts you open by hand are worth. This upgrade multiplies the combo's extra value; long combos pay off big.
+  - Key: upgrade.combo_power.value
+    Text: "x{0:0.##} kombo \xF6d\xFCl\xFC"
+    English: x{0:0.##} combo reward
+  - Key: upgrade.toy_value.name
+    Text: Parlak Oyuncaklar
+    English: Shiny Toys
+  - Key: upgrade.toy_value.description
+    Text: "Hediyelerden \xE7\u0131kan b\xFCt\xFCn oyuncaklar\u0131n de\u011Feri \xE7arp\u0131l\u0131r. Elflerin ve patlamalar\u0131n a\xE7t\u0131klar\u0131 da buna dahildir."
+    English: Every toy from every gift is worth more. This includes the ones the elves and the blasts open.
+  - Key: upgrade.toy_value.value
+    Text: "x{0:0.##} de\u011Fer"
+    English: x{0:0.##} value
+  - Key: upgrade.gold_chance.name
+    Text: "Alt\u0131n Dokunu\u015F"
+    English: Golden Touch
+  - Key: upgrade.gold_chance.description
+    Text: "Elinde a\xE7t\u0131\u011F\u0131n her hediyede, oyunca\u011F\u0131n alt\u0131n \xE7\u0131kma \u015Fans\u0131 olur. Alt\u0131n oyuncak normalinden 10 kat de\u011Ferlidir."
+    English: Every gift you open by hand has a chance to hold a golden toy. A golden toy is worth 10 times the normal one.
+  - Key: upgrade.gold_chance.value
+    Text: "%{0:0.#} \u015Fans"
+    English: '{0:0.#}% chance'
+  - Key: upgrade.gold_power.name
+    Text: "Saf Alt\u0131n"
+    English: Pure Gold
+  - Key: upgrade.gold_power.description
+    Text: "Alt\u0131n oyuncaklar\u0131n de\u011Feri bir kat daha \xE7arp\u0131l\u0131r. Alt\u0131n Dokunu\u015F ne kadar y\xFCksekse o kadar i\u015Fe yarar."
+    English: Golden toys are multiplied once more. The higher your Golden Touch, the more this pays.
+  - Key: upgrade.gold_power.value
+    Text: "x{0:0.##} alt\u0131n de\u011Feri"
+    English: x{0:0.##} golden value
+  - Key: upgrade.load_bonus.name
+    Text: "S\u0131k\u0131 Pres"
+    English: Tight Press
+  - Key: upgrade.load_bonus.description
+    Text: "Makineye 20'den \xE7ok oyuncak att\u0131\u011F\u0131nda kazand\u0131\u011F\u0131n ek Ne\u015Fe \xE7arp\u0131l\u0131r. Geni\u015F Huni ve B\xFCy\xFCk \xC7anta ile birlikte g\xFC\xE7lenir."
+    English: The extra Joy you get for putting more than 20 toys into the machine is multiplied. Grows with Wide Hopper and Big Bag.
+  - Key: upgrade.load_bonus.value
+    Text: "x{0:0.##} ek Ne\u015Fe"
+    English: x{0:0.##} extra Joy
+  - Key: upgrade.elf_value.name
+    Text: Usta Elfler
+    English: Master Elves
+  - Key: upgrade.elf_value.description
+    Text: "Elflerin a\xE7t\u0131\u011F\u0131 hediyelerden \xE7\u0131kan oyuncaklar\u0131n de\u011Feri \xE7arp\u0131l\u0131r. Senin a\xE7t\u0131klar\u0131n de\u011Fi\u015Fmez."
+    English: Toys from the gifts the elves open are worth more. Yours stay the same.
+  - Key: upgrade.elf_value.value
+    Text: "x{0:0.##} elf de\u011Feri"
+    English: x{0:0.##} elf value
+  - Key: upgrade.elf_speed.name
+    Text: "S\u0131cak Kakao"
+    English: Hot Cocoa
+  - Key: upgrade.elf_speed.description
+    Text: "Elfler iki hediye aras\u0131nda daha az bekler. x0.5, bekleme yar\u0131ya indi demektir: elfler iki kat h\u0131zl\u0131 \xE7al\u0131\u015F\u0131r."
+    English: 'Elves wait less between two gifts. x0.5 means half the wait: the elves work twice as fast.'
+  - Key: upgrade.elf_speed.value
+    Text: x{0:0.##} bekleme
+    English: x{0:0.##} wait
+  - Key: upgrade.blast_chance.name
+    Text: "Hediye Patlamas\u0131"
+    English: Gift Blast
+  - Key: upgrade.blast_chance.description
+    Text: "Elinde a\xE7t\u0131\u011F\u0131n hediye bazen patlar ve y\u0131\u011F\u0131ndaki kom\u015Fu hediyeleri de a\xE7ar. \xC7\u0131kan oyuncaklar do\u011Frudan makineye u\xE7ar, \xE7antanda yer tutmaz."
+    English: A gift you open by hand sometimes bursts and opens its neighbours in the pile too. Their toys fly straight to the machine and take no room in your bag.
+  - Key: upgrade.blast_chance.value
+    Text: "%{0:0.#} \u015Fans"
+    English: '{0:0.#}% chance'
+  - Key: upgrade.blast_size.name
+    Text: "B\xFCy\xFCk Patlama"
+    English: Big Blast
+  - Key: upgrade.blast_size.description
+    Text: "Her patlama y\u0131\u011F\u0131ndan daha \xE7ok hediye a\xE7ar. Hediye Patlamas\u0131'n\u0131n \u015Fans\u0131 artt\u0131k\xE7a daha \xE7ok i\u015Fe yarar."
+    English: Every blast opens more gifts from the pile. The higher your Gift Blast chance, the more it pays.
+  - Key: upgrade.blast_size.value
+    Text: +{0:0} hediye
+    English: +{0:0} gifts
+  - Key: upgrade.storm_time.name
+    Text: "Uzun F\u0131rt\u0131na"
+    English: Long Storm
+  - Key: upgrade.storm_time.description
+    Text: "Y\u0131ld\u0131zl\u0131 bir hediye a\xE7\u0131nca kar f\u0131rt\u0131nas\u0131 ba\u015Flar ve b\xFCt\xFCn oyuncaklar daha de\u011Ferli olur. Bu geli\u015Ftirme f\u0131rt\u0131nay\u0131 uzat\u0131r."
+    English: Opening a starred gift starts a snowstorm and every toy is worth more. This upgrade makes the storm last longer.
+  - Key: upgrade.storm_time.value
+    Text: +{0:0} saniye
+    English: +{0:0} seconds
+  - Key: upgrade.storm_power.name
+    Text: "Sert F\u0131rt\u0131na"
+    English: Fierce Storm
+  - Key: upgrade.storm_power.description
+    Text: "Kar f\u0131rt\u0131nas\u0131 s\xFCrerken a\xE7\u0131lan her oyuncak daha da de\u011Ferli olur. F\u0131rt\u0131na ba\u015Flay\u0131nca h\u0131zl\u0131 h\u0131zl\u0131 hediye a\xE7."
+    English: Every toy opened during a snowstorm is worth even more. When the storm starts, open gifts fast.
+  - Key: upgrade.storm_power.value
+    Text: "x{0:0.##} f\u0131rt\u0131na de\u011Feri"
+    English: x{0:0.##} storm value
+  - Key: upgrade.storm_chance.name
+    Text: "Kar \xC7a\u011F\u0131ran"
+    English: Snow Caller
+  - Key: upgrade.storm_chance.description
+    Text: "Y\u0131ld\u0131zl\u0131 hediye beklemene gerek kalmaz: elinde a\xE7t\u0131\u011F\u0131n her hediye k\xFC\xE7\xFCk bir \u015Fansla kar f\u0131rt\u0131nas\u0131 ba\u015Flat\u0131r."
+    English: 'No need to wait for a starred gift: every gift you open by hand has a small chance to start a snowstorm.'
+  - Key: upgrade.storm_chance.value
+    Text: "%{0:0.#} \u015Fans"
+    English: '{0:0.#}% chance'
+  - Key: hud.keys
+    Text: Anahtar
+    English: Keys
+  - Key: hint.locked
+    Text: "Kilitli! Anahtar\u0131 ba\u015Fka bir hediyeden \xE7\u0131kacak"
+    English: Locked! Its key will come out of another gift
+  - Key: hint.unlock
+    Text: "T\u0131kla, kilidi anahtarla a\xE7"
+    English: Click to unlock it with a key
+  - Key: hint.runner
+    Text: "Bu hediye ka\xE7\u0131yor! Pe\u015Fini b\u0131rakma, yorulunca yakalars\u0131n"
+    English: This gift runs away! Keep after it; you'll catch it when it gets tired
+  - Key: slot.title
+    Text: "Noel\n\u015Eans\u0131"
+    English: 'Christmas
+
+      Luck'
+  - Key: slot.bet
+    Text: "BAH\u0130S"
+    English: BET
+  - Key: slot.times
+    Text: x{0:0.#}
+    English: x{0:0.#}
+  - Key: slot.storm
+    Text: KAR
+    English: SNOW
+  - Key: slot.jackpot
+    Text: "\u0130KRAM\u0130YE!"
+    English: JACKPOT!
+  - Key: slot.poor
+    Text: "NE\u015EE YETM\u0130YOR"
+    English: NOT ENOUGH JOY
+  - Key: hint.slot
+    Text: "T\u0131kla, kolu \xE7ek"
+    English: Click to pull the lever
+  - Key: upgrade.slot.name
+    Text: "Noel \u015Eans\u0131"
+    English: Christmas Luck
+  - Key: upgrade.slot.description
+    Text: "Salona bir \u015Fans makinesi gelir. Ne\u015Fenle bahis koy ve kolu \xE7ek: \xFC\xE7 ayn\u0131 oyuncak bahsini katlar, tutmazsa bahsi kaybedersin. Sonraki seviyeler \xF6d\xFClleri b\xFCy\xFCt\xFCr."
+    English: 'A lucky machine arrives in the hall. Bet your Joy and pull the lever: three of the same toy multiply your bet, otherwise you lose it. Later levels raise the prizes.'
+  - Key: upgrade.slot.value
+    Text: "\xF6d\xFCller x{0:0.##}"
+    English: prizes x{0:0.##}
+  - Key: upgrade.slot.level.0
+    Text: Makine yok
+    English: No machine
+  - Key: slot.share
+    Text: '%{0:0.#}'
+    English: '{0:0.#}%'
+  - Key: slot.all
+    Text: "HEPS\u0130"
+    English: ALL
+  - Key: hint.slot_bet
+    Text: "T\u0131kla, bahsi se\xE7"
+    English: Click to choose your bet
+  - Key: grinder.sign
+    Text: "Ne\u015Fe\n\xD6\u011F\xFCt\xFCc\xFC"
+    English: 'Joy
+
+      Grinder'
+  - Key: chest.title
+    Text: "Anahtar Sand\u0131\u011F\u0131"
+    English: Key Chest
+  - Key: chest.price
+    Text: '{0} / {1} anahtar'
+    English: '{0} / {1} keys'
+  - Key: chest.refused
+    Text: "Sand\u0131k {0} anahtar istiyor. Anahtarlar hediyelerden ve elf isteklerinden \xE7\u0131kar"
+    English: The chest wants {0} keys. Keys come from gifts and elf requests
+  - Key: hint.chest
+    Text: "T\u0131kla, sand\u0131\u011F\u0131 anahtarlar\u0131nla a\xE7"
+    English: Click to open the chest with your keys
+  - Key: hint.chest_poor
+    Text: "Anahtar\u0131n yetmiyor: hediyelerden ve elf isteklerinden \xE7\u0131kar"
+    English: 'Not enough keys: they come from gifts and elf requests'
+  - Key: hint.chest_card
+    Text: "T\u0131kla, bu kart\u0131 se\xE7"
+    English: Click to pick this card
+  - Key: boost.golden.name
+    Text: "Alt\u0131n Eller"
+    English: Golden Hands
+  - Key: boost.golden.text
+    Text: "30 saniye boyunca a\xE7t\u0131\u011F\u0131n her hediyeden alt\u0131n oyuncak \xE7\u0131kar"
+    English: For 30 seconds every gift you open holds a golden toy
+  - Key: boost.frenzy.name
+    Text: "\xC7\u0131lg\u0131n Elfler"
+    English: Crazy Elves
+  - Key: boost.frenzy.text
+    Text: "Elfler 90 saniye boyunca \xFC\xE7 kat h\u0131zl\u0131 \xE7al\u0131\u015F\u0131r, bulduklar\u0131 \xFC\xE7 kat de\u011Ferli olur"
+    English: For 90 seconds the elves work three times as fast and their finds are worth three times as much
+  - Key: boost.blast.name
+    Text: Patlama
+    English: Blast
+  - Key: boost.blast.text
+    Text: "S\u0131radaki 10 hediyen patlar ve \xE7evresindekileri de a\xE7ar"
+    English: Your next 10 gifts burst and open the ones around them
+  - Key: boost.storm.name
+    Text: "B\xFCy\xFCk F\u0131rt\u0131na"
+    English: Great Storm
+  - Key: boost.storm.text
+    Text: "Hemen her zamankinden uzun ve g\xFC\xE7l\xFC bir kar f\u0131rt\u0131nas\u0131 ba\u015Flar"
+    English: A snowstorm longer and stronger than usual starts right away
+  - Key: boost.grinder.name
+    Text: "Turbo \xD6\u011F\xFCt\xFCc\xFC"
+    English: Turbo Grinder
+  - Key: boost.grinder.text
+    Text: "\xD6\u011F\xFCt\xFCc\xFC 90 saniye boyunca iki kat Ne\u015Fe verir"
+    English: For 90 seconds the grinder gives double Joy
+  - Key: boost.strength.name
+    Text: "Dev G\xFCc\xFC"
+    English: Giant Strength
+  - Key: boost.strength.text
+    Text: "Ellerin 60 saniye boyunca on kat g\xFC\xE7l\xFC olur"
+    English: For 60 seconds your hands are ten times stronger
+  - Key: boost.combo.name
+    Text: "Kombo Ate\u015Fi"
+    English: Combo Fever
+  - Key: boost.combo.text
+    Text: "90 saniye boyunca kombon ge\xE7 s\xF6ner ve iki kat kazand\u0131r\u0131r"
+    English: For 90 seconds your combo fades slowly and pays double
+  - Key: boost.dust.name
+    Text: Sihirli Toz
+    English: Magic Dust
+  - Key: boost.dust.text
+    Text: "\xC7\u0131kan her oyuncak 2 dakika boyunca iki kat de\u011Ferli olur"
+    English: For 2 minutes every toy is worth double
+  - Key: boost.purse.name
+    Text: "Ne\u015Fe Kesesi"
+    English: Joy Purse
+  - Key: boost.purse.text
+    Text: "Hemen 400 oyuncak \xF6\u011F\xFCtm\xFC\u015F kadar Ne\u015Fe kazan\u0131rs\u0131n"
+    English: You get as much Joy as grinding 400 toys, right now
+  - Key: boost.boiler.name
+    Text: "K\u0131zg\u0131n Kazan"
+    English: Boiling Boiler
+  - Key: giant.fell
+    Text: Dev Hediye geliyor!
+    English: The Giant Gift is coming!
+  - Key: giant.opened
+    Text: "Dev Hediye a\xE7\u0131ld\u0131! Baca a\xE7\u0131k"
+    English: The Giant Gift is open! The chimney is clear
+  - Key: hint.giant
+    Text: "T\u0131kla, Dev Hediye'nin k\xE2\u011F\u0131d\u0131n\u0131 y\u0131rt"
+    English: Click to tear the Giant Gift's paper
+  - Key: hint.giant_hold
+    Text: "Bas\u0131l\u0131 tut, Dev Hediye'nin k\xE2\u011F\u0131d\u0131n\u0131 y\u0131rt"
+    English: Hold to tear the Giant Gift's paper
+  - Key: request.title
+    Text: "Elf \u0130stekleri"
+    English: Elf Requests
+  - Key: request.progress
+    Text: '{0} / {1}'
+    English: '{0} / {1}'
+  - Key: request.keys
+    Text: '{0} anahtar'
+    English: '{0} keys'
+  - Key: request.joy
+    Text: "{0} Ne\u015Fe"
+    English: '{0} Joy'
+  - Key: request.take
+    Text: "Tamam! \xD6d\xFCl\xFC al"
+    English: Done! Take your reward
+  - Key: request.ready
+    Text: "\xD6d\xFCl\xFCn panoda"
+    English: Your reward is on the board
+  - Key: request.done
+    Text: "Elf iste\u011Fi tamam! \xD6d\xFCl panoda"
+    English: Elf request done! Reward on the board
+  - Key: hint.request
+    Text: "T\u0131kla, \xF6d\xFCl\xFCn\xFC al"
+    English: Click to take your reward
+  - Key: request.toy
+    Text: '{1} bul'
+    English: Find {1}
+  - Key: request.combo
+    Text: '{0} kombo yap'
+    English: Reach a {0} combo
+  - Key: request.hand
+    Text: "Elinle {0} hediye a\xE7"
+    English: Open {0} gifts by hand
+  - Key: request.load
+    Text: "Tek seferde {0} oyuncak \xF6\u011F\xFCt"
+    English: Grind {0} toys in one go
+  - Key: request.upgrade
+    Text: "{0} geli\u015Ftirme al"
+    English: Buy {0} upgrades
+  - Key: request.blast
+    Text: '{0} hediye patlat'
+    English: Blast {0} gifts
+  - Key: request.golden
+    Text: "{0} alt\u0131n oyuncak \xE7\u0131kar"
+    English: Find {0} golden toys
+  - Key: request.locked
+    Text: "{0} kilitli hediye a\xE7"
+    English: Open {0} locked gifts
+  - Key: request.runner
+    Text: "{0} ka\xE7an hediye yakala"
+    English: Catch {0} runaway gifts
+  - Key: shelf.title
+    Text: "Oyuncak Raf\u0131"
+    English: Toy Shelf
+  - Key: shelf.count
+    Text: "{0} / {1} oyuncak, {2} alt\u0131n: hepsi +%{3} Ne\u015Fe"
+    English: '{0} / {1} toys, {2} golden: all +{3}% Joy'
+  - Key: shelf.new
+    Text: 'Yeni oyuncak: {0}! Rafa koy'
+    English: 'New toy: {0}! Put it on the shelf'
+  - Key: shelf.golden
+    Text: "Alt\u0131n {0}! Rafa koy"
+    English: Golden {0}! Put it on the shelf
+  - Key: event.wind.name
+    Text: "U\xE7an Hediyeler"
+    English: Flying Gifts
+  - Key: event.wind.start
+    Text: "R\xFCzg\xE2r! U\xE7an hediyeleri yakala: y\u0131\u011F\u0131na \xE7arp\u0131p patlarlar"
+    English: 'Wind! Catch the flying gifts: they crash into the pile and burst'
+  - Key: event.march.name
+    Text: "Ka\xE7ak Askerler"
+    English: Runaway Soldiers
+  - Key: event.march.start
+    Text: "Askerler ka\xE7\u0131yor! Yakalad\u0131\u011F\u0131n asker y\u0131\u011F\u0131na dal\u0131p patlar"
+    English: The soldiers are escaping! A soldier you catch dives into the pile and bursts
+  - Key: event.frost.name
+    Text: "Buz Bloklar\u0131"
+    English: Ice Blocks
+  - Key: event.frost.start
+    Text: "Her yer dondu! K\u0131rd\u0131\u011F\u0131n buz y\u0131\u011F\u0131na d\xFC\u015F\xFCp hediyeleri patlat\u0131r"
+    English: Everything froze! Ice you break drops onto the pile and bursts gifts
+  - Key: event.boiler.name
+    Text: "K\u0131zg\u0131n Kazan"
+    English: Boiling Boiler
+  - Key: event.boiler.start
+    Text: "Kazan ta\u015F\u0131yor! \xD6\u011F\xFCt\xFCc\xFC iki kat"
+    English: The boiler is overflowing! Grinder doubled
+  - Key: event.stars.name
+    Text: "Y\u0131ld\u0131z Ya\u011Fmuru"
+    English: Star Shower
+  - Key: event.stars.start
+    Text: "Y\u0131ld\u0131z ya\u011Fmuru! Toplad\u0131\u011F\u0131n y\u0131ld\u0131z y\u0131\u011F\u0131na d\xFC\u015F\xFCp patlar"
+    English: Star shower! Stars you catch fall onto the pile and burst
+  - Key: hint.target_catch
+    Text: "T\u0131kla, yakala!"
+    English: Click to catch it!
+  - Key: hint.target_break
+    Text: "T\u0131kla, buzu k\u0131r"
+    English: Click to break the ice
+  - Key: boost.stove.name
+    Text: "Harl\u0131 \u015E\xF6mine"
+    English: Roaring Fire
+  - Key: boost.stove.text
+    Text: "\u015E\xF6mine harland\u0131! \xD6\u011F\xFCt\xFCc\xFC g\xFC\xE7lendi"
+    English: The fire is roaring! The grinder got stronger
+  - Key: hud.sack
+    Text: "\xC7uval"
+    English: Sack
+  - Key: hint.trash
+    Text: "T\u0131kla, k\xE2\u011F\u0131tlar\u0131 \xE7uvala doldur"
+    English: Click to fill your sack with paper
+  - Key: hint.sack_full
+    Text: "\xC7uval\u0131n dolu: \u015F\xF6mineye bo\u015Falt"
+    English: 'Your sack is full: empty it into the fireplace'
+  - Key: hint.stove
+    Text: "T\u0131kla, \xE7uval\u0131 \u015F\xF6mineye bo\u015Falt"
+    English: Click to empty your sack into the fireplace
+  - Key: hint.stove_empty
+    Text: "\u015E\xF6mine k\xE2\u011F\u0131t bekliyor: yerdeki k\xE2\u011F\u0131tlar\u0131 \xE7uvala topla"
+    English: 'The fireplace wants paper: gather the paper on the floor into your sack'
+  - Key: trash.messy
+    Text: "Yer k\xE2\u011F\u0131t doldu, yava\u015Flad\u0131n!"
+    English: The floor is full of paper, you're slower!
+  - Key: trash.sack_full
+    Text: "\xC7uval dolu: \u015F\xF6mineye bo\u015Falt"
+    English: 'Sack full: empty it into the fireplace'
+  - Key: trash.sack_empty
+    Text: "\xC7uval bo\u015F: k\xE2\u011F\u0131t topla"
+    English: 'Sack empty: gather paper'
+  - Key: hint.shelf_put
+    Text: "T\u0131kla, oyunca\u011F\u0131 rafa koy"
+    English: Click to put the toy on the shelf
+  - Key: hint.shelf_golden
+    Text: "T\u0131kla, alt\u0131n oyunca\u011F\u0131 rafa koy"
+    English: Click to put the golden toy on the shelf
+  - Key: shelf.set_done
+    Text: 'Set tamam: {0}! {1}'
+    English: 'Set complete: {0}! {1}'
+  - Key: shelf.set.cookies.name
+    Text: Kurabiyeler
+    English: Cookies
+  - Key: shelf.set.cookies.text
+    Text: "\xC7antan %20 b\xFCy\xFCd\xFC"
+    English: Your bag grew by 20%
+  - Key: shelf.set.ornaments.name
+    Text: "A\u011Fa\xE7 S\xFCsleri"
+    English: Tree Ornaments
+  - Key: shelf.set.ornaments.text
+    Text: "B\xFCt\xFCn oyuncaklar %15 daha de\u011Ferli"
+    English: Every toy is worth 15% more
+  - Key: shelf.set.sweets.name
+    Text: "Tatl\u0131lar"
+    English: Sweets
+  - Key: shelf.set.sweets.text
+    Text: "Kombon 3 saniye ge\xE7 s\xF6ner"
+    English: Your combo fades 3 seconds later
+  - Key: shelf.set.fireside.name
+    Text: "S\u0131cak K\xF6\u015Fe"
+    English: Cozy Corner
+  - Key: shelf.set.fireside.text
+    Text: "\xD6\u011F\xFCt\xFCc\xFC %15 daha \xE7abuk \xF6\u011F\xFCt\xFCr"
+    English: The grinder works 15% faster
+  - Key: shelf.set.bells.name
+    Text: "Ziller ve Fi\u015Fekler"
+    English: Bells and Crackers
+  - Key: shelf.set.bells.text
+    Text: "Hediyelerin patlama \u015Fans\u0131 +%2"
+    English: Gifts get +2% blast chance
+  - Key: shelf.set.village.name
+    Text: "K\u0131\u015F K\xF6y\xFC"
+    English: Winter Village
+  - Key: shelf.set.village.text
+    Text: "Kar f\u0131rt\u0131nas\u0131 10 saniye uzun s\xFCrer"
+    English: Snowstorms last 10 seconds longer
+  - Key: shelf.set.toyshop.name
+    Text: "Oyuncak D\xFCkk\xE2n\u0131"
+    English: Toy Shop
+  - Key: shelf.set.toyshop.text
+    Text: "\xD6\u011F\xFCt\xFCc\xFC %25 daha \xE7ok Ne\u015Fe verir"
+    English: The grinder gives 25% more Joy
+  - Key: upgrade.sack.name
+    Text: "B\xFCy\xFCk \xC7uval"
+    English: Big Sack
+  - Key: upgrade.sack.description
+    Text: "K\xE2\u011F\u0131t \xE7uval\u0131n daha \xE7ok k\xE2\u011F\u0131t al\u0131r. \u015E\xF6mineye daha seyrek gidersin, gitti\u011Finde ate\u015F daha \xE7ok harlan\u0131r."
+    English: Your paper sack holds more paper. You go to the fireplace less often, and the fire roars more when you do.
+  - Key: upgrade.sack.value
+    Text: "{0:0} k\xE2\u011F\u0131t"
+    English: '{0:0} paper'
+  - Key: upgrade.magnet.name
+    Text: "K\xE2\u011F\u0131t M\u0131knat\u0131s\u0131"
+    English: Paper Magnet
+  - Key: upgrade.magnet.description
+    Text: "Bir k\xE2\u011F\u0131t topunu al\u0131nca \xE7evresindeki toplar da \xE7uval\u0131na u\xE7ar. Her seviyede daha uzaktakileri \xE7eker."
+    English: When you pick up a paper ball, the balls around it fly into your sack too. Every level pulls from farther away.
+  - Key: upgrade.magnet.value
+    Text: '{0:0.#} metre'
+    English: '{0:0.#} meters'
+  - Key: upgrade.magnet.level.0
+    Text: Tek tek
+    English: One by one
+  - Key: upgrade.stove_time.name
+    Text: "Uzun Yanan \u015E\xF6mine"
+    English: Long-Burning Fire
+  - Key: upgrade.stove_time.description
+    Text: "Her k\xE2\u011F\u0131t \u015F\xF6minede daha uzun yanar ve \u015F\xF6mine daha uzun s\xFCre harl\u0131 kalabilir: 4 dakikadan 6'ya, sonra 8'e."
+    English: 'Every piece of paper burns longer and the fire can stay roaring longer: from 4 minutes to 6, then 8.'
+  - Key: upgrade.stove_time.value
+    Text: "x{0:0.##} yanma s\xFCresi"
+    English: x{0:0.##} burn time
+  - Key: upgrade.bellows.name
+    Text: "K\xF6r\xFCk"
+    English: Bellows
+  - Key: upgrade.bellows.description
+    Text: "\u015E\xF6mine harl\u0131yken \xF6\u011F\xFCt\xFCc\xFC daha \xE7ok Ne\u015Fe verir: 1,5 kat yerine 1,75 kat, sonra 2 kat."
+    English: 'While the fire roars the grinder gives more Joy: 1.75 times instead of 1.5, then 2 times.'
+  - Key: upgrade.bellows.value
+    Text: "x{0:0.##} \u015F\xF6mine g\xFCc\xFC"
+    English: x{0:0.##} fire power
+  - Key: ending.restart
+    Text: "Yeniden ba\u015Fla"
+    English: Start over
+  - Key: upgrade.lucky.name
+    Text: "\u015Eansl\u0131 Paket"
+    English: Lucky Pack
+  - Key: upgrade.lucky.description
+    Text: "Elinde a\xE7t\u0131\u011F\u0131n hediyeden bazen iki oyuncak \xE7\u0131kar. \u0130kincisi do\u011Frudan \xF6\u011F\xFCt\xFCc\xFCye u\xE7ar, \xE7antanda yer tutmaz."
+    English: A gift you open by hand sometimes holds two toys. The second flies straight to the grinder and takes no room in your bag.
+  - Key: upgrade.lucky.value
+    Text: "%{0:0.#} \u015Fans"
+    English: '{0:0.#}% chance'
+  - Key: upgrade.twin.name
+    Text: "\xC7ift El"
+    English: Twin Hands
+  - Key: upgrade.twin.description
+    Text: "Elinde bir hediyeyi a\xE7\u0131nca bazen y\u0131\u011F\u0131ndaki en yak\u0131n hediye de kendili\u011Finden a\xE7\u0131l\u0131r."
+    English: When you open a gift by hand, sometimes the nearest gift in the pile opens by itself too.
+  - Key: upgrade.twin.value
+    Text: "%{0:0.#} \u015Fans"
+    English: '{0:0.#}% chance'
+  - Key: upgrade.giant_power.name
+    Text: Dev Makas
+    English: Giant Shears
+  - Key: upgrade.giant_power.description
+    Text: "Kat\u0131n sonundaki Dev Hediye'ye vurdu\u011Fun her darbe kat kat g\xFC\xE7lenir; dev kurdeleyi daha \xE7abuk kesersin."
+    English: Every stroke you land on the Giant Gift at the end of a floor is many times stronger; you cut the giant ribbon sooner.
+  - Key: upgrade.giant_power.value
+    Text: "x{0:0.##} Dev Hediye g\xFCc\xFC"
+    English: x{0:0.##} Giant Gift power
+  - Key: upgrade.auto_feed.name
+    Text: "Otomatik \xD6\u011F\xFCtme"
+    English: Auto Grind
+  - Key: upgrade.auto_feed.description
+    Text: "\xD6\u011F\xFCt\xFCc\xFCn\xFCn yan\u0131na gelince \xE7antan kendili\u011Finden bo\u015Fal\u0131r; t\u0131klamana gerek kalmaz."
+    English: Your bag empties by itself when you get near the grinder; no click needed.
+  - Key: upgrade.auto_feed.value
+    Text: '{0:0.##}'
+    English: '{0:0.##}'
+  - Key: upgrade.auto_feed.level.0
+    Text: Elle
+    English: By hand
+  - Key: upgrade.auto_feed.level.1
+    Text: "Kendili\u011Finden"
+    English: Automatic
+  - Key: upgrade.conveyor.name
+    Text: "Konvey\xF6r Bant"
+    English: Conveyor Belt
+  - Key: upgrade.conveyor.description
+    Text: "\xD6\u011F\xFCt\xFCc\xFCn\xFCn yan\u0131na \u015Feker \xE7ubuklu bir bant kurulur. Bant \xE7antandaki oyuncaklar\u0131 sen nerede olursan ol \xF6\u011F\xFCt\xFCc\xFCye ta\u015F\u0131r."
+    English: A candy-striped belt is set up next to the grinder. It carries the toys in your bag to the grinder wherever you are.
+  - Key: upgrade.conveyor.value
+    Text: saniyede {0:0.#} oyuncak
+    English: '{0:0.#} toys per second'
+  - Key: upgrade.sweeper.name
+    Text: "\xC7\xF6p\xE7\xFC Elf"
+    English: Sweeper Elf
+  - Key: upgrade.sweeper.description
+    Text: "K\u0131rm\u0131z\u0131 \xF6nl\xFCkl\xFC bir elf yerdeki k\xE2\u011F\u0131tlar\u0131 toplar ve \u015F\xF6mineye atar. \u015E\xF6mine sen u\u011Fra\u015Fmadan harl\u0131 kal\u0131r."
+    English: An elf in a red apron picks up the paper on the floor and throws it into the fireplace. The fire keeps roaring without your help.
+  - Key: upgrade.sweeper.value
+    Text: "x{0:0.##} h\u0131z"
+    English: x{0:0.##} speed
+  - Key: hint.book
+    Text: "T\u0131kla, koleksiyon defterini a\xE7"
+    English: Click to open the collection book
+  - Key: hint.book_close
+    Text: "T\u0131kla, defteri kapat"
+    English: Click to close the book
+  - Key: book.title
+    Text: Koleksiyon Defteri
+    English: Collection Book
+  - Key: book.set
+    Text: '{0}: {1}'
+    English: '{0}: {1}'
+  - Key: book.set_done
+    Text: '{0} (tamam): {1}'
+    English: '{0} (complete): {1}'
+  - Key: book.footer
+    Text: "Ye\u015Filler rafa konmay\u0131 bekliyor, ??? hen\xFCz bulunmad\u0131"
+    English: Green ones wait for the shelf, ??? not found yet
+  - Key: found.new
+    Text: Yeni oyuncak!
+    English: New toy!
+  - Key: found.golden
+    Text: "Alt\u0131n oyuncak!"
+    English: Golden toy!
+  - Key: found.name
+    Text: "{0}: rafa koymay\u0131 unutma"
+    English: '{0}: don''t forget to shelve it'
+  - Key: boost.event_all.name
+    Text: Kusursuz Av
+    English: Perfect Hunt
+  - Key: boost.event_all.text
+    Text: "Hepsini yakalad\u0131n! 60 saniye oyuncaklar 2 kat de\u011Ferli"
+    English: You caught them all! Toys are worth double for 60 seconds
+  - Key: boost.event_miss.name
+    Text: "Ka\xE7an F\u0131rsat"
+    English: Missed Chance
+  - Key: boost.event_miss.text
+    Text: "Ka\xE7\u0131rd\u0131n! 45 saniye oyuncaklar %30 az de\u011Ferli"
+    English: You missed some! Toys are worth 30% less for 45 seconds
+  - Key: boost.frost_miss.name
+    Text: "Donmu\u015F Salon"
+    English: Frozen Hall
+  - Key: boost.frost_miss.text
+    Text: "Buzlar kald\u0131! 45 saniye yava\u015F y\xFCr\xFCr, yava\u015F \xF6\u011F\xFCt\xFCrs\xFCn"
+    English: Ice was left! You walk and grind slowly for 45 seconds
+  - Key: event.scored
+    Text: "Olay bitti: {0} / {1} yakaland\u0131, +{2} Ne\u015Fe"
+    English: 'Event over: {0} / {1} caught, +{2} Joy'
+  - Key: book.about
+    Text: "Hediyelerden \xE7\u0131kan her yeni oyuncak bu deftere girer. Karanl\u0131k resimler hen\xFCz bulunmayanlar.\n\nYeni buldu\u011Fun oyuncak raf\u0131n yan\u0131nda bekler: raftaki parlayan yerine bak\u0131p t\u0131kla. Raftaki her oyuncak b\xFCt\xFCn oyuncaklar\u0131n de\u011Ferini %1, alt\u0131n h\xE2li %2 art\u0131r\u0131r.\n\nBir sayfan\u0131n b\xFCt\xFCn oyuncaklar\u0131 rafa konunca o setin \xF6d\xFCl\xFC kal\u0131c\u0131 olarak senindir."
+    English: 'Every new toy that comes out of a gift goes into this book. Dark pictures are the ones not found yet.
+
+
+      A toy you just found waits next to the shelf: look at its glowing spot on the shelf and click. Every toy on the shelf makes all toys worth 1% more, its golden version 2%.
+
+
+      When every toy on a page is on the shelf, that set''s reward is yours for good.'
+  - Key: book.previous
+    Text: Geri
+    English: Back
+  - Key: book.next
+    Text: "\u0130leri"
+    English: Next
+  - Key: book.stamp
+    Text: Tamam!
+    English: Done!
+  - Key: book.waiting
+    Text: Rafa koy!
+    English: Shelve it!
+  - Key: book.golden
+    Text: "Alt\u0131n {0}"
+    English: Golden {0}
+  - Key: book.unknown
+    Text: ???
+    English: ???
+  - Key: found.set
+    Text: '{0}  {1} / {2}'
+    English: '{0}  {1} / {2}'
+  - Key: event.live
+    Text: "{0}:  {1} / {2} yakaland\u0131  \xB7  {3} sn"
+    English: "{0}:  {1} / {2} caught  \xB7  {3} s"
+  - Key: event.live_time
+    Text: "{0}  \xB7  {1} sn"
+    English: "{0}  \xB7  {1} s"
+  - Key: event.result_all
+    Text: Kusursuz!
+    English: Perfect!
+  - Key: event.result
+    Text: Olay bitti
+    English: Event over
+  - Key: event.result_count
+    Text: "{0} / {1} yakaland\u0131"
+    English: '{0} / {1} caught'
+  - Key: event.result_line
+    Text: "{0} / {1} yakaland\u0131. {2}"
+    English: '{0} / {1} caught. {2}'
+  - Key: event.result_joy
+    Text: "+{0} Ne\u015Fe"
+    English: +{0} Joy
+  - Key: menu.continue
+    Text: Devam Et
+    English: Continue
+  - Key: menu.new
+    Text: Yeni Oyun
+    English: New Game
+  - Key: menu.settings
+    Text: Ayarlar
+    English: Settings
+  - Key: menu.quit
+    Text: "\xC7\u0131k\u0131\u015F"
+    English: Quit
+  - Key: menu.new_ask
+    Text: "Kay\u0131tl\u0131 oyunun silinip en ba\u015Ftan yeni bir oyun ba\u015Flayacak. Emin misin?"
+    English: Your saved game will be deleted and a new game will start from the beginning. Are you sure?
+  - Key: menu.yes
+    Text: Evet
+    English: Yes
+  - Key: menu.no
+    Text: "Vazge\xE7"
+    English: Cancel
+  - Key: menu.paused
+    Text: "Duraklat\u0131ld\u0131"
+    English: Paused
+  - Key: menu.resume
+    Text: Devam Et
+    English: Resume
+  - Key: menu.restart
+    Text: "Ba\u015Ftan Ba\u015Fla"
+    English: Start Over
+  - Key: menu.restart_ask
+    Text: "B\xFCt\xFCn ilerlemen silinip oyun \xE7at\u0131 kat\u0131ndan yeniden ba\u015Flayacak. Emin misin?"
+    English: All your progress will be deleted and the game will start again from the attic. Are you sure?
+  - Key: menu.main
+    Text: "Ana Men\xFC"
+    English: Main Menu
+  - Key: menu.quit_game
+    Text: "Oyundan \xC7\u0131k"
+    English: Quit Game
+  - Key: settings.title
+    Text: Ayarlar
+    English: Settings
+  - Key: settings.master
+    Text: Ana ses
+    English: Master volume
+  - Key: settings.music
+    Text: "M\xFCzik"
+    English: Music
+  - Key: settings.sfx
+    Text: Efektler
+    English: Effects
+  - Key: settings.look
+    Text: Fare hassasiyeti
+    English: Mouse sensitivity
+  - Key: settings.fullscreen
+    Text: Tam ekran
+    English: Full screen
+  - Key: settings.back
+    Text: Geri
+    English: Back
+  - Key: settings.language
+    Text: Dil
+    English: Language
+  - Key: settings.turkish
+    Text: "T\xFCrk\xE7e"
+    English: "T\xFCrk\xE7e"
+  - Key: settings.english
+    Text: English
+    English: English

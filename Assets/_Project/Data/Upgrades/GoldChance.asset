@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fba3f426a33f654695a845459828744, type: 3}
+  m_Name: GoldChance
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.UpgradeDefinition
+  _id: gold_chance
+  _levels:
+  - Floor: 1
+    Cost: 830
+  - Floor: 1
+    Cost: 5500
+  - Floor: 1
+    Cost: 140000
+  - Floor: 1
+    Cost: 1500000
+  - Floor: 2
+    Cost: 47000000
+  - Floor: 2
+    Cost: 300000000
+  - Floor: 4
+    Cost: 340000000000
+  - Floor: 4
+    Cost: 1400000000000
+  _effect: {fileID: 11400000, guid: b6399678a455dd642968fc5b22d9ba7d, type: 2}
+  _requires: {fileID: 11400000, guid: cee6f0a767688984ca9aee5dc416e7bc, type: 2}
+  _requiredLevel: 1
+  _branch: 1
+  _treePosition: {x: -3, y: 0}

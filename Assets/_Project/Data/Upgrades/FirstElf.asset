@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fba3f426a33f654695a845459828744, type: 3}
+  m_Name: FirstElf
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.UpgradeDefinition
+  _id: first_elf
+  _levels:
+  - Floor: 1
+    Cost: 410
+  - Floor: 1
+    Cost: 14000
+  - Floor: 1
+    Cost: 220000
+  _effect: {fileID: 11400000, guid: 46afe2ca2575ff14b9b5285508ef462e, type: 2}
+  _requires: {fileID: 11400000, guid: 1828434059e9bc344b84434df2cbe3c1, type: 2}
+  _requiredLevel: 2
+  _branch: 3
+  _treePosition: {x: 1, y: -1}

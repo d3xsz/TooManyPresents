@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fba3f426a33f654695a845459828744, type: 3}
+  m_Name: Sweeper
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.UpgradeDefinition
+  _id: sweeper
+  _levels:
+  - Floor: 1
+    Cost: 690
+  - Floor: 1
+    Cost: 160000
+  - Floor: 2
+    Cost: 29000000
+  _effect: {fileID: 11400000, guid: d6b4cdae170f5c04987417e583643c24, type: 2}
+  _requires: {fileID: 11400000, guid: 52f5f6bff44a62a46b2347f808b79995, type: 2}
+  _requiredLevel: 1
+  _branch: 3
+  _treePosition: {x: 2, y: -3}

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fba3f426a33f654695a845459828744, type: 3}
+  m_Name: LoadBonus
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.UpgradeDefinition
+  _id: load_bonus
+  _levels:
+  - Floor: 1
+    Cost: 7600
+  - Floor: 1
+    Cost: 130000
+  - Floor: 1
+    Cost: 2000000
+  - Floor: 2
+    Cost: 30000000
+  - Floor: 2
+    Cost: 240000000
+  _effect: {fileID: 11400000, guid: 30956e095efa56b489991e4d0db0653c, type: 2}
+  _requires: {fileID: 11400000, guid: 180ba850cf0611047a73b683dfac9d2b, type: 2}
+  _requiredLevel: 1
+  _branch: 2
+  _treePosition: {x: 3, y: 0}

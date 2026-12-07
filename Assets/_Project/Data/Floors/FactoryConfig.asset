@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7067d85a9a4940146b0ef4343513d4e7, type: 3}
+  m_Name: FactoryConfig
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.FactoryConfig
+  _floors:
+  - {fileID: 11400000, guid: b4b1216b4b4ae1143ad2623559500a4e, type: 2}
+  - {fileID: 11400000, guid: 2a01af23b1f50a94ab98430b212c5f11, type: 2}
+  - {fileID: 11400000, guid: de7f4c3be23a3b84f9b09c7aa41bab22, type: 2}
+  - {fileID: 11400000, guid: 8a04ca4cb151b544482e3f6a46e73e91, type: 2}
+  - {fileID: 11400000, guid: d5337e20576c44f42bbc2e04caacb58a, type: 2}

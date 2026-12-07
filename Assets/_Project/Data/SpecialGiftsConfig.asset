@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9f15e1235101a9d438d6783d236afea8, type: 3}
+  m_Name: SpecialGiftsConfig
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.SpecialGiftsConfig
+  _giftsPerKey: {x: 70, y: 110}
+  _reactionSeconds: 0.35
+  _hopDistance: {x: 1.4, y: 3}
+  _playerSpace: 1.5
+  _tries: 40

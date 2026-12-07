@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bec43d98e5bee3247ad035a77061dc22, type: 3}
+  m_Name: 1_Attic_Pile
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.PileConfig
+  _totalGifts: 1200
+  _types:
+  - {fileID: 11400000, guid: 50bda32bdf6a2834fa9088f4c866134e, type: 2}
+  - {fileID: 11400000, guid: ebfc883e09ecdd843b7166a417b0d2e1, type: 2}
+  - {fileID: 11400000, guid: 01dd90df8be186342b9b4ba1c80599d9, type: 2}
+  - {fileID: 11400000, guid: 041b44a4c08e5cf4ab7f242ab1f41d37, type: 2}
+  - {fileID: 11400000, guid: 9bcb3207b0f764446a32816421458735, type: 2}
+  _cellSize: 0.42
+  _radius: {x: 3.2, y: 3.4}
+  _profile: 0.75
+  _twist: 5
+  _shift: 0.012
+  _maxStep: 3
+  _rollsPerSecond: 30
+  _playerSpace: 0.9
+  _boxPool: 48
+  _lingerSeconds: 0.6

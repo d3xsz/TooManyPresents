@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 991a4ea08862caf4f9908b0eca5e5bac, type: 3}
+  m_Name: Train
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.ToyType
+  _id: train
+  _value: 15
+  _mesh: {fileID: 4300000, guid: 4f566964c7661494880539a8d1a310f9, type: 2}
+  _materials:
+  - {fileID: 2100000, guid: 011556fc14ae0b54d927a83222954ead, type: 2}
+  _icon: {fileID: 7114885465217784225, guid: e1f04971edab2a641957655aab6eab09, type: 3}

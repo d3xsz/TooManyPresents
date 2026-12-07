@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 991a4ea08862caf4f9908b0eca5e5bac, type: 3}
+  m_Name: TallSnowman
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.ToyType
+  _id: tall_snowman
+  _value: 15
+  _mesh: {fileID: 4300000, guid: 9138edc1715bdef4c972112fee29c670, type: 2}
+  _materials:
+  - {fileID: 2100000, guid: 011556fc14ae0b54d927a83222954ead, type: 2}
+  _icon: {fileID: -6226932036865493449, guid: 2d623def70953a740b2c1736b9db42ec, type: 3}

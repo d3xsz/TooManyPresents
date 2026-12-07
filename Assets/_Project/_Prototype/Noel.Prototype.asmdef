@@ -1,0 +1,28 @@
+{
+    "name":  "Noel.Prototype",
+    "rootNamespace":  "Noel.Prototype",
+    "references":  [
+                       "Noel.Core",
+                       "Noel.Gameplay",
+                       "Noel.Presentation"
+                   ],
+    "includePlatforms":  [
+
+                         ],
+    "excludePlatforms":  [
+
+                         ],
+    "allowUnsafeCode":  false,
+    "overrideReferences":  false,
+    "precompiledReferences":  [
+
+                              ],
+    "autoReferenced":  true,
+    "defineConstraints":  [
+
+                          ],
+    "versionDefines":  [
+
+                       ],
+    "noEngineReferences":  false
+}

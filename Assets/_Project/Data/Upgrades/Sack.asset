@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fba3f426a33f654695a845459828744, type: 3}
+  m_Name: Sack
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.UpgradeDefinition
+  _id: sack
+  _levels:
+  - Floor: 1
+    Cost: 550
+  - Floor: 1
+    Cost: 9700
+  - Floor: 1
+    Cost: 160000
+  _effect: {fileID: 11400000, guid: 01bc79e74f8a90343951d0c9de882097, type: 2}
+  _requires: {fileID: 11400000, guid: e23e94c75f7cc6641bde91bc993bdbb2, type: 2}
+  _requiredLevel: 1
+  _branch: 1
+  _treePosition: {x: 1, y: 2}

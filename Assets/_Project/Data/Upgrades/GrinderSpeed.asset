@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9fba3f426a33f654695a845459828744, type: 3}
+  m_Name: GrinderSpeed
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.UpgradeDefinition
+  _id: grinder_speed
+  _levels:
+  - Floor: 1
+    Cost: 230
+  - Floor: 1
+    Cost: 6600
+  - Floor: 1
+    Cost: 31000
+  - Floor: 1
+    Cost: 1400000
+  - Floor: 2
+    Cost: 31000000
+  - Floor: 3
+    Cost: 2500000000
+  _effect: {fileID: 11400000, guid: 013580dcee2b91b44b46366bbf7a5e4a, type: 2}
+  _requires: {fileID: 11400000, guid: 1828434059e9bc344b84434df2cbe3c1, type: 2}
+  _requiredLevel: 1
+  _branch: 2
+  _treePosition: {x: 2, y: -1}

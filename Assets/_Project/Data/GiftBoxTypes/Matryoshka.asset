@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5834267df6875744ab5274b10ea7aefd, type: 3}
+  m_Name: Matryoshka
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.GiftBoxType
+  _id: matryoshka
+  _weight: 1.2
+  _strokeCount: 4
+  _startsSnowstorm: 0
+  _blastCount: 0
+  _innerBoxes: 2
+  _innerScale: 0.78
+  _needsKey: 0
+  _hops: 0
+  _toys:
+  - Toy: {fileID: 11400000, guid: 25878ab5b9e2f4d418878162e72788e8, type: 2}
+    Weight: 45
+  - Toy: {fileID: 11400000, guid: fa63df8b8d936e346be4f19ff6d6705e, type: 2}
+    Weight: 45
+  - Toy: {fileID: 11400000, guid: 38bccd0419dfc244eb60c641b8f17317, type: 2}
+    Weight: 10
+  _prefab: {fileID: 5029907103953425587, guid: 30708a4f4bc966242b759a5bda74c924, type: 3}
+  _shapes:
+  - {fileID: 11400000, guid: 2bb86c8f761e10f4a8cd6a5e6165fadc, type: 2}
+  _looks:
+  - Wrap: {fileID: 2100000, guid: 499af7c206d97da4daaad07620aded52, type: 2}
+    Ribbon: {fileID: 2100000, guid: c34ae2c50e9ad8b4fa57a0d5c22b4a93, type: 2}
+  - Wrap: {fileID: 2100000, guid: 941d7c966bea6f343ac753f36b8f82dd, type: 2}
+    Ribbon: {fileID: 2100000, guid: c34ae2c50e9ad8b4fa57a0d5c22b4a93, type: 2}
+  - Wrap: {fileID: 2100000, guid: 987c7994ea8642545bedca80c582d484, type: 2}
+    Ribbon: {fileID: 2100000, guid: c34ae2c50e9ad8b4fa57a0d5c22b4a93, type: 2}
+  _size: 0.4
+  _heldScale: 1.45
+  _openJingle: {fileID: 0}

@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5834267df6875744ab5274b10ea7aefd, type: 3}
+  m_Name: Giant_IceCellar
+  m_EditorClassIdentifier: Noel.Gameplay::Noel.Gameplay.GiftBoxType
+  _id: giant
+  _weight: 5
+  _strokeCount: 14
+  _startsSnowstorm: 0
+  _blastCount: 0
+  _innerBoxes: 0
+  _innerScale: 0.78
+  _needsKey: 0
+  _hops: 0
+  _toys:
+  - Toy: {fileID: 11400000, guid: 24c84c05457184d44be84c3178517c99, type: 2}
+    Weight: 22
+  - Toy: {fileID: 11400000, guid: e3447fb30f425e44e92ba668efbeca59, type: 2}
+    Weight: 24
+  - Toy: {fileID: 11400000, guid: a4238035bfa0ad74f9d436307262f1e9, type: 2}
+    Weight: 22
+  - Toy: {fileID: 11400000, guid: bacba2805527b5a4ba2f66664bf2243f, type: 2}
+    Weight: 18
+  - Toy: {fileID: 11400000, guid: fa63df8b8d936e346be4f19ff6d6705e, type: 2}
+    Weight: 10
+  - Toy: {fileID: 11400000, guid: 38bccd0419dfc244eb60c641b8f17317, type: 2}
+    Weight: 4
+  _prefab: {fileID: 5029907103953425587, guid: 30708a4f4bc966242b759a5bda74c924, type: 3}
+  _shapes:
+  - {fileID: 11400000, guid: 64f3833aad08d6b4cb8d44b7790607a1, type: 2}
+  - {fileID: 11400000, guid: adf019f79d90a5848b9a1cdc55d81933, type: 2}
+  _looks:
+  - Wrap: {fileID: 2100000, guid: ac2591c942417e54fb282c281f0d08d1, type: 2}
+    Ribbon: {fileID: 2100000, guid: 6afd122ab56a2ca4dbff96cd58e7187c, type: 2}
+  - Wrap: {fileID: 2100000, guid: 987c7994ea8642545bedca80c582d484, type: 2}
+    Ribbon: {fileID: 2100000, guid: b23ca07759c177448b520f86fd20d686, type: 2}
+  _size: 0.42
+  _heldScale: 1.5
+  _openJingle: {fileID: 0}
