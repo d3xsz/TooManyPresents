@@ -30,7 +30,7 @@ Start in the attic, pull boxes off the pile and tear them open by hand: ribbon, 
 
 ## Download
 
-Windows build: on itch.io (link coming soon).
+Windows build: [d3xs.itch.io/too-many-presents](https://d3xs.itch.io/too-many-presents)
 
 ## Building from source
 
@@ -77,7 +77,7 @@ Noel arifesi ve Noel Baba kendi hediye fabrikasında kilitli kaldı. Çocukları
 
 ### İndir
 
-Windows sürümü: itch.io (bağlantı yakında).
+Windows sürümü: [d3xs.itch.io/too-many-presents](https://d3xs.itch.io/too-many-presents)
 
 ### Kaynaktan derleme
 
